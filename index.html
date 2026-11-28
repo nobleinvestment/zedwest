@@ -98,6 +98,7 @@ p{margin:0}
 .brand span{display:block;font-family:var(--font-display);font-weight:300;font-size:10.5px;letter-spacing:.34em;line-height:1;margin-top:5px}
 .top-wa{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-display);font-weight:700;font-size:14px;text-decoration:none;padding:9px 14px;border-radius:999px;background:#fff}
 .top-wa svg{width:18px;height:18px;color:var(--wa)}
+.top nav{display:none}
 
 /* ---------- hero ---------- */
 .hero{position:relative;background:var(--ice);overflow:hidden;isolation:isolate}
@@ -155,7 +156,7 @@ input:focus,select:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 
 [hidden]{display:none!important}
 
 /* ---------- sections ---------- */
-section{padding-block:52px}
+section{padding-block:52px;scroll-margin-top:8px}
 .sec-head{display:grid;gap:8px;margin-bottom:26px}
 .sec-head h2{font-weight:800;font-size:clamp(25px,6.4vw,36px)}
 .sec-head p{color:var(--slate);max-width:38em}
@@ -166,20 +167,26 @@ section{padding-block:52px}
 .why h3{font-size:18px;font-weight:700}
 .why p{color:var(--slate);font-size:15.5px}
 
-/* project photos */
+/* project photos: one gallery, three groups.
+   Mobile: each group is a swipe strip. Desktop: a tidy grid. */
 figure{margin:0}
 .ph{position:relative;overflow:hidden;border-radius:var(--r);background:var(--ice)}
 .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.shots{display:grid;gap:10px}
-.shots .lead{aspect-ratio:4/3}
-.shots .thumbs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.shots .thumbs figure{aspect-ratio:4/5}
-.shots-title{font-family:var(--font-display);font-weight:700;font-size:20px;margin:30px 0 12px;display:flex;align-items:center;gap:10px}
-.shots-title::before{content:"";width:14px;height:14px;background:var(--navy);clip-path:polygon(0 0,55% 0,100% 45%,100% 100%,0 100%)}
-.fin{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
-.fin figure{aspect-ratio:3/4}
-.fin figure.lead{grid-column:1/-1;aspect-ratio:4/3}
-.view{aspect-ratio:4/3;margin-top:22px;max-width:560px}
+.gal{background:var(--paper)}
+.gal-group+.gal-group{margin-top:30px}
+.gal-title{font-family:var(--font-display);font-weight:700;font-size:19px;margin:0 0 12px;display:flex;align-items:center;gap:10px}
+.gal-title::before{content:"";flex:none;width:14px;height:14px;background:var(--navy);clip-path:polygon(0 0,55% 0,100% 45%,100% 100%,0 100%)}
+.gal-title small{margin-inline-start:auto;font-family:var(--font-body);font-weight:400;font-size:13px;color:var(--slate);white-space:nowrap}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding-inline:20px;scroll-padding-inline:20px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip .thumbs{display:contents}
+.strip figure{flex:none;height:min(62vw,300px);scroll-snap-align:start}
+.strip .l{aspect-ratio:4/3}
+.strip .p{aspect-ratio:3/4}
+
+/* shared CTA row under a section */
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.cta-row .btn{flex:1 1 220px}
 
 /* price ledger: the one loud moment */
 .ledger{background:var(--navy);color:#fff;position:relative;overflow:hidden;isolation:isolate}
@@ -195,10 +202,11 @@ figure{margin:0}
 .row .price b{font-family:var(--font-display);font-weight:800;font-size:clamp(44px,13vw,76px);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
 .row .price small{font-family:var(--font-display);font-weight:500;font-size:14px;color:#B9CBE6;margin-inline-start:6px}
 .ledger .note{margin-top:22px;color:#D6E3F5;font-size:15.5px;max-width:40em}
-.ledger .btn{margin-top:22px}
+.ledger .btn-ghost{color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.row .pick{display:inline-block;margin-top:4px;padding-block:8px;font-family:var(--font-display);font-weight:500;font-size:14px;color:#fff;text-underline-offset:5px}
 
 /* decision */
-.decide{display:grid;gap:22px}
+.decide{display:grid;gap:22px;margin-top:36px}
 .quote{font-family:var(--font-display);font-weight:800;font-size:clamp(28px,7.6vw,46px);line-height:1.4}
 .quote span{display:block;color:var(--slate);font-weight:500}
 .duo{display:grid;gap:12px}
@@ -219,10 +227,13 @@ figure{margin:0}
 .abroad{margin-top:22px;background:#fff;border-radius:var(--r);padding:16px 18px;font-family:var(--font-display);font-weight:500}
 
 /* faq */
-.faq{display:grid;gap:0;border-top:1px solid var(--ice-2);margin:0}
-.faq div{padding-block:18px;border-bottom:1px solid var(--ice-2);display:grid;gap:4px}
-.faq dt{font-family:var(--font-display);font-weight:700;font-size:17px}
-.faq dd{margin:0;color:var(--slate);font-size:15.5px;max-width:42em}
+.faq{border-top:1px solid var(--ice-2);max-width:820px}
+.faq details{border-bottom:1px solid var(--ice-2)}
+.faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px;padding-block:16px;font-family:var(--font-display);font-weight:700;font-size:17px;line-height:1.5}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;font-weight:500;font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"\2212"}
+.faq p{color:var(--slate);font-size:15.5px;max-width:42em;padding-bottom:18px}
 
 /* final */
 .final{background:var(--navy);color:#fff;text-align:center;position:relative;overflow:hidden;isolation:isolate}
@@ -242,8 +253,7 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
 .fab{display:none}
 
 @media (min-width:700px){
-  .why{grid-template-columns:1fr 1fr}
-  .gallery{grid-template-columns:repeat(3,1fr)}
+  .why{grid-template-columns:repeat(3,1fr)}
   .duo{grid-template-columns:1fr 1fr}
   .two{grid-template-columns:1fr 1fr}
 }
@@ -252,13 +262,20 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
   .hero{background:linear-gradient(to left,rgba(0,30,80,.86),rgba(0,30,80,.66) 50%,rgba(0,30,80,.22)),url("assets/zed-hero.jpg") center 40%/cover no-repeat var(--navy)}
   .hero .wrap{grid-template-columns:1.1fr .9fr;align-items:center;gap:48px;padding-block:52px 68px}
   .hero-copy{margin:0;padding:0;background:none}
-  .shots{grid-template-columns:1.25fr 1fr}
-  .shots .lead{aspect-ratio:auto;height:100%}
-  .shots .thumbs figure{aspect-ratio:1/1}
-  .fin{grid-template-columns:2fr 1fr 1fr}
-  .fin figure{aspect-ratio:auto;height:100%}
-  .fin figure.lead{grid-column:auto;aspect-ratio:4/3;height:auto}
-  .view{max-width:none}
+  .top nav{display:flex;gap:26px;font-family:var(--font-display);font-weight:500;font-size:14.5px}
+  .top nav a{text-decoration:none;padding-block:6px}
+  .top nav a:hover{text-decoration:underline;text-underline-offset:6px}
+  .gal-title small{display:none}
+  .gal-group+.gal-group{margin-top:40px}
+  .strip{display:grid;overflow:visible;margin-inline:0;padding-inline:0;scroll-snap-type:none}
+  .strip figure{height:auto}
+  .strip.row4{grid-template-columns:16fr 9fr 9fr 16fr}
+  .strip.mosaic{grid-template-columns:1.25fr 1fr}
+  .strip.mosaic .lead{aspect-ratio:auto}
+  .strip.mosaic .thumbs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .strip.mosaic .thumbs figure{aspect-ratio:1/1}
+  .cta-row .btn{flex:0 0 auto}
+  .decide{margin-top:48px}
   section{padding-block:76px}
   .noble-grid{grid-template-columns:1fr 1fr;gap:48px}
   .decide{grid-template-columns:.9fr 1.1fr;align-items:center;gap:48px}
@@ -282,6 +299,12 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
       <svg aria-hidden="true"><use href="#i-n"/></svg>
       <div><b>NOBLE</b><span>INVESTMENT</span></div>
     </a>
+    <nav aria-label="اقسام الصفحة">
+      <a href="#prices">الاسعار</a>
+      <a href="#why">ليه <span class="ltr">ZED West</span></a>
+      <a href="#gallery">الصور</a>
+      <a href="#faq">الاسئلة</a>
+    </nav>
     <a class="top-wa js-wa" data-place="header" href="https://wa.me/201130482850" target="_blank" rel="noopener">
       <svg aria-hidden="true"><use href="#i-wa"/></svg>واتساب
     </a>
@@ -405,64 +428,8 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
   </div>
 </div>
 
-<!-- ================= WHY ZED WEST ================= -->
-<section>
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="mark" aria-hidden="true"></div>
-      <h2>ليه <span class="ltr">ZED West</span>؟</h2>
-      <p>اربع تفاصيل بتفرق في القرار، قبل اسم المشروع.</p>
-    </div>
-    <div class="why">
-      <article><h3>مطور معروف</h3><p>المشروع من <span class="ltr">ORA Developments</span>، شركة المهندس نجيب ساويرس.</p></article>
-      <article><h3>في الشيخ زايد</h3><p>المشروع في مدينة الشيخ زايد.</p></article>
-      <article><h3>تشطيب كامل بالتكييفات</h3><p>الوحدة بتتسلم متشطبة بالكامل ومعاها التكييفات.</p></article>
-      <article><h3>سداد حتى 10 سنين</h3><p>انظمة تقسيط توصل لحد 10 سنين.</p></article>
-    </div>
-    <h3 class="shots-title">تشطيب كامل بالتكييفات</h3>
-    <div class="fin">
-      <figure class="ph lead"><img src="assets/zed-fin-1.jpg" alt="ريسبشن وسفرة متشطبين بالكامل في ZED West وفتحات التكييف ظاهرة في السقف" width="1280" height="960" loading="lazy" decoding="async"></figure>
-      <figure class="ph"><img src="assets/zed-fin-2.jpg" alt="غرفة نوم متشطبة بشبابيك كبيرة واطلالة على المدينة في ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
-      <figure class="ph"><img src="assets/zed-fin-3.jpg" alt="حمام متشطب بالكامل في ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
-    </div>
-  </div>
-</section>
-
-<!-- ================= PROJECT PHOTOS ================= -->
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head" style="margin-bottom:0">
-      <div class="mark" aria-hidden="true"></div>
-      <h2>صور من <span class="ltr">ZED West</span></h2>
-      <p>صور حقيقية من المشروع، من برا ومن جوه.</p>
-    </div>
-
-    <h3 class="shots-title">المباني والمساحات الخضرا</h3>
-    <div class="shots">
-      <figure class="ph lead"><img src="assets/zed-ext-1.jpg" alt="مباني ZED West السكنية البيضا حوالين ساحة واسعة تحت سما زرقا" width="1280" height="963" loading="lazy" decoding="async"></figure>
-      <div class="thumbs">
-        <figure class="ph"><img src="assets/zed-ext-2.jpg" alt="برج القوس المميز في ZED West والنخل قدامه" width="720" height="960" loading="lazy" decoding="async"></figure>
-        <figure class="ph"><img src="assets/zed-ext-3.jpg" alt="مساحة خضرا واسعة قدام مباني ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
-        <figure class="ph"><img src="assets/zed-ext-4.jpg" alt="ابراج ZED West وحديقة فيها تراك للجري" width="960" height="720" loading="lazy" decoding="async"></figure>
-        <figure class="ph"><img src="assets/zed-ext-5.jpg" alt="برج القوس في ZED West من الساحة" width="720" height="960" loading="lazy" decoding="async"></figure>
-      </div>
-    </div>
-
-    <h3 class="shots-title">من جوه</h3>
-    <div class="shots">
-      <figure class="ph lead"><img src="assets/zed-int-1.jpg" alt="ريسبشن مفتوح على بلكونة باطلالة على المدينة في ZED West" width="1280" height="960" loading="lazy" decoding="async"></figure>
-      <div class="thumbs">
-        <figure class="ph"><img src="assets/zed-int-2.jpg" alt="ريسبشن بسقف عالي وشبابيك من الارض للسقف في ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
-        <figure class="ph"><img src="assets/zed-int-3.jpg" alt="سفرة بسقف عالي وشبابيك كبيرة واطلالة على المدينة في ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
-        <figure class="ph"><img src="assets/zed-int-4.jpg" alt="لوبي بحوايط رخام وقعدة انتظار في ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
-        <figure class="ph"><img src="assets/zed-int-5.jpg" alt="غرفة نوم بالوان هادية واطلالة على المدينة في ZED West" width="960" height="720" loading="lazy" decoding="async"></figure>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= UNITS + PRICES ================= -->
-<section class="ledger">
+<!-- ================= 1. UNITS + PRICES ================= -->
+<section class="ledger" id="prices">
   <div class="wrap">
     <div class="sec-head">
       <div class="mark" aria-hidden="true"></div>
@@ -470,23 +437,34 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
       <p>الاسعار بالمليون جنيه، وكلها "تبدا من".</p>
     </div>
     <div class="rows">
-      <div class="row"><div><h3>استوديو</h3><span class="from">تبدا من</span></div><div class="price"><b>6.5</b><small>مليون جنيه</small></div></div>
-      <div class="row"><div><h3>غرفة نوم واحدة</h3><span class="from">تبدا من</span></div><div class="price"><b>8</b><small>مليون جنيه</small></div></div>
-      <div class="row"><div><h3>غرفتين نوم</h3><span class="from">تبدا من</span></div><div class="price"><b>11</b><small>مليون جنيه</small></div></div>
+      <div class="row"><div><h3>استوديو</h3><span class="from">تبدا من</span><a class="pick" href="#lead" data-unit="unit-studio">سجل اهتمامك بالاستوديو</a></div><div class="price"><b>6.5</b><small>مليون جنيه</small></div></div>
+      <div class="row"><div><h3>غرفة نوم واحدة</h3><span class="from">تبدا من</span><a class="pick" href="#lead" data-unit="unit-1br">سجل اهتمامك بالغرفة</a></div><div class="price"><b>8</b><small>مليون جنيه</small></div></div>
+      <div class="row"><div><h3>غرفتين نوم</h3><span class="from">تبدا من</span><a class="pick" href="#lead" data-unit="unit-2br">سجل اهتمامك بالغرفتين</a></div><div class="price"><b>11</b><small>مليون جنيه</small></div></div>
     </div>
     <p class="note">المساحات، المقدم، ومواعيد الاستلام: المستشار هيشاركها معاك بالتفصيل حسب الوحدة اللي تناسبك.</p>
-    <a class="btn btn-light" href="#lead">اطلب التفاصيل</a>
+    <div class="cta-row">
+      <a class="btn btn-light" href="#lead">اطلب التفاصيل</a>
+      <a class="btn btn-ghost js-wa" data-place="prices" href="https://wa.me/201130482850" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>اسال على واتساب</a>
+    </div>
   </div>
 </section>
 
-<!-- ================= PAYMENT + HOTEL MANAGEMENT ================= -->
-<section>
-  <div class="wrap decide">
-    <div>
-      <p class="quote">امتلاك العقار قرار.<span>إدارته قرار تاني.</span></p>
-      <figure class="ph view"><img src="assets/zed-view-1.jpg" alt="بلكونة في ZED West وقت الغروب باطلالة على الحديقة" width="1280" height="960" loading="lazy" decoding="async"></figure>
+<!-- ================= 2. WHY ZED WEST + PAYMENT + HOTEL MANAGEMENT ================= -->
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="mark" aria-hidden="true"></div>
+      <h2>ليه <span class="ltr">ZED West</span>؟</h2>
+      <p>التفاصيل اللي بتفرق في القرار، قبل اسم المشروع.</p>
     </div>
-    <div class="duo">
+    <div class="why">
+      <article><h3>مطور معروف</h3><p>المشروع من <span class="ltr">ORA Developments</span>، شركة المهندس نجيب ساويرس.</p></article>
+      <article><h3>في الشيخ زايد</h3><p>المشروع في مدينة الشيخ زايد.</p></article>
+      <article><h3>تشطيب كامل بالتكييفات</h3><p>الوحدة بتتسلم متشطبة بالكامل ومعاها التكييفات.</p></article>
+    </div>
+    <div class="decide">
+      <p class="quote">امتلاك العقار قرار.<span>إدارته قرار تاني.</span></p>
+      <div class="duo">
       <article>
         <div class="big num">10 <span style="font-size:18px;font-weight:500">سنين</span></div>
         <h3>انظمة سداد مريحة</h3>
@@ -498,11 +476,67 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
         <p>لو مش عايز تدير الوحدة بنفسك، تقدر تختار الادارة الفندقية من <span class="ltr">OBM</span>. والاختيار ليك.</p>
       </article>
     </div>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-navy" href="#lead">اعرف المقدم والاقساط</a>
+    </div>
   </div>
 </section>
 
-<!-- ================= WHY NOBLE ================= -->
-<section class="noble">
+<!-- ================= 3. PHOTO GALLERY (all project photos) ================= -->
+<section class="gal" id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="mark" aria-hidden="true"></div>
+      <h2>صور من <span class="ltr">ZED West</span></h2>
+      <p>صور حقيقية من المشروع، من برا ومن جوه.</p>
+    </div>
+
+    <div class="gal-group">
+      <h3 class="gal-title">التشطيب والاطلالة<small aria-hidden="true">اسحب لباقي الصور</small></h3>
+      <div class="strip row4">
+        <figure class="ph lead l"><img src="assets/zed-fin-1.jpg" alt="ريسبشن وسفرة متشطبين بالكامل في ZED West وفتحات التكييف ظاهرة في السقف" width="1280" height="960" loading="lazy" decoding="async"></figure>
+        <figure class="ph p"><img src="assets/zed-fin-2.jpg" alt="غرفة نوم متشطبة بشبابيك كبيرة واطلالة على المدينة في ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
+        <figure class="ph p"><img src="assets/zed-fin-3.jpg" alt="حمام متشطب بالكامل في ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
+        <figure class="ph l"><img src="assets/zed-view-1.jpg" alt="بلكونة في ZED West وقت الغروب باطلالة على الحديقة" width="1280" height="960" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+
+    <div class="gal-group">
+      <h3 class="gal-title">المباني والمساحات الخضرا<small aria-hidden="true">اسحب لباقي الصور</small></h3>
+      <div class="strip mosaic">
+        <figure class="ph lead l"><img src="assets/zed-ext-1.jpg" alt="مباني ZED West السكنية البيضا حوالين ساحة واسعة تحت سما زرقا" width="1280" height="963" loading="lazy" decoding="async"></figure>
+        <div class="thumbs">
+          <figure class="ph p"><img src="assets/zed-ext-2.jpg" alt="برج القوس المميز في ZED West والنخل قدامه" width="720" height="960" loading="lazy" decoding="async"></figure>
+          <figure class="ph p"><img src="assets/zed-ext-3.jpg" alt="مساحة خضرا واسعة قدام مباني ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
+          <figure class="ph l"><img src="assets/zed-ext-4.jpg" alt="ابراج ZED West وحديقة فيها تراك للجري" width="960" height="720" loading="lazy" decoding="async"></figure>
+          <figure class="ph p"><img src="assets/zed-ext-5.jpg" alt="برج القوس في ZED West من الساحة" width="720" height="960" loading="lazy" decoding="async"></figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="gal-group">
+      <h3 class="gal-title">من جوه<small aria-hidden="true">اسحب لباقي الصور</small></h3>
+      <div class="strip mosaic">
+        <figure class="ph lead l"><img src="assets/zed-int-1.jpg" alt="ريسبشن مفتوح على بلكونة باطلالة على المدينة في ZED West" width="1280" height="960" loading="lazy" decoding="async"></figure>
+        <div class="thumbs">
+          <figure class="ph p"><img src="assets/zed-int-2.jpg" alt="ريسبشن بسقف عالي وشبابيك من الارض للسقف في ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
+          <figure class="ph p"><img src="assets/zed-int-3.jpg" alt="سفرة بسقف عالي وشبابيك كبيرة واطلالة على المدينة في ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
+          <figure class="ph p"><img src="assets/zed-int-4.jpg" alt="لوبي بحوايط رخام وقعدة انتظار في ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
+          <figure class="ph l"><img src="assets/zed-int-5.jpg" alt="غرفة نوم بالوان هادية واطلالة على المدينة في ZED West" width="960" height="720" loading="lazy" decoding="async"></figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a class="btn btn-navy" href="#lead">سجل اهتمامك</a>
+      <a class="btn btn-ghost js-wa" data-place="gallery" href="https://wa.me/201130482850" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>كلمنا واتساب</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 4. WHY NOBLE ================= -->
+<section class="noble" id="noble">
   <div class="wrap noble-grid">
     <img src="assets/brand-banner.jpg" alt="Noble Investment - Because Your Investment Should Be Noble" width="960" height="356">
     <div>
@@ -521,27 +555,27 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
   </div>
 </section>
 
-<!-- ================= FAQ ================= -->
-<section>
+<!-- ================= 5. FAQ ================= -->
+<section id="faq">
   <div class="wrap">
     <div class="sec-head">
       <div class="mark" aria-hidden="true"></div>
       <h2>اسئلة بتتسال كتير</h2>
     </div>
-    <dl class="faq">
-      <div><dt>مين المطور بتاع <span class="ltr">ZED West</span>؟</dt><dd><span class="ltr">ORA Developments</span>، شركة المهندس نجيب ساويرس.</dd></div>
-      <div><dt>المشروع فين؟</dt><dd>في مدينة الشيخ زايد.</dd></div>
-      <div><dt>الاسعار بتبدا من كام؟</dt><dd>الاستوديو يبدا من 6.5 مليون جنيه، الغرفة من 8 مليون، والغرفتين من 11 مليون.</dd></div>
-      <div><dt>الوحدات بتتسلم متشطبة؟</dt><dd>ايوه، تشطيب كامل بالتكييفات.</dd></div>
-      <div><dt>ايه نظام السداد؟</dt><dd>فيه انظمة تقسيط حتى 10 سنين. المقدم وتفاصيل الاقساط المستشار هيوضحها لك.</dd></div>
-      <div><dt>يعني ايه ادارة فندقية؟ وهل هي اجبارية؟</dt><dd>هي خدمة اختيارية من <span class="ltr">OBM</span> لادارة الوحدة. تختارها لو حابب، ومش اجبارية.</dd></div>
-      <div><dt>انا برا مصر، ينفع اتابع معاكم؟</dt><dd>ايوه، نقدر نتابع معاك اونلاين. اختار كود بلدك في الفورم او كلمنا واتساب.</dd></div>
-      <div><dt>المساحات ومواعيد الاستلام ايه؟</dt><dd>بتختلف حسب الوحدة. سجل بياناتك والمستشار هيبعت لك التفاصيل.</dd></div>
-    </dl>
+    <div class="faq">
+      <details open><summary>مين المطور بتاع <span class="ltr">ZED West</span>؟</summary><p><span class="ltr">ORA Developments</span>، شركة المهندس نجيب ساويرس.</p></details>
+      <details><summary>المشروع فين؟</summary><p>في مدينة الشيخ زايد.</p></details>
+      <details><summary>الاسعار بتبدا من كام؟</summary><p>الاستوديو يبدا من 6.5 مليون جنيه، الغرفة من 8 مليون، والغرفتين من 11 مليون.</p></details>
+      <details><summary>الوحدات بتتسلم متشطبة؟</summary><p>ايوه، تشطيب كامل بالتكييفات.</p></details>
+      <details><summary>ايه نظام السداد؟</summary><p>فيه انظمة تقسيط حتى 10 سنين. المقدم وتفاصيل الاقساط المستشار هيوضحها لك.</p></details>
+      <details><summary>يعني ايه ادارة فندقية؟ وهل هي اجبارية؟</summary><p>هي خدمة اختيارية من <span class="ltr">OBM</span> لادارة الوحدة. تختارها لو حابب، ومش اجبارية.</p></details>
+      <details><summary>انا برا مصر، ينفع اتابع معاكم؟</summary><p>ايوه، نقدر نتابع معاك اونلاين. اختار كود بلدك في الفورم او كلمنا واتساب.</p></details>
+      <details><summary>المساحات ومواعيد الاستلام ايه؟</summary><p>بتختلف حسب الوحدة. سجل بياناتك والمستشار هيبعت لك التفاصيل.</p></details>
+    </div>
   </div>
 </section>
 
-<!-- ================= FINAL CTA ================= -->
+<!-- ================= 6. FINAL CTA ================= -->
 <section class="final">
   <div class="wrap">
     <h2>خد قرارك على اساس التفاصيل</h2>
@@ -570,6 +604,21 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
   <a class="btn btn-wa js-wa" data-place="dock" href="https://wa.me/201130482850" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>واتساب</a>
 </div>
 <a class="btn btn-wa fab js-wa" data-place="fab" href="https://wa.me/201130482850" target="_blank" rel="noopener" aria-label="كلمنا واتساب" title="كلمنا واتساب"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+
+<!-- Price rows: tapping "سجل اهتمامك بـ..." pre-selects that unit type in the form. -->
+<script>
+(function(){
+  var picks = document.querySelectorAll("[data-unit]");
+  for (var i = 0; i < picks.length; i++){
+    picks[i].addEventListener("click", function(){
+      try {
+        var radio = document.getElementById(this.getAttribute("data-unit"));
+        if (radio) radio.checked = true;
+      } catch(e){}
+    });
+  }
+})();
+</script>
 
 <!-- =====================================================================
      EDIT HERE (2/2): nothing below normally needs changing.
