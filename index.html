@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZED West | Noble Investment</title>
+<meta name="description" content="وحدات ZED West في الشيخ زايد من ORA Developments. تشطيب كامل بالتكييفات وتقسيط حتى 10 سنين. سجل اهتمامك مع Noble Investment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- =====================================================================
+     EDIT HERE (1/2): SETTINGS
+     Everything the team may need to change lives in this one block.
+     ===================================================================== -->
+<script>
+var SITE = {
+  // --- Project photos -------------------------------------------------
+  // The photos are plain files in assets/ (zed-hero, zed-ext-1..5,
+  // zed-int-1..5, zed-fin-1..3, zed-view-1). To swap one, replace the file
+  // and keep the same name.
+
+  // --- WhatsApp ---------------------------------------------------------
+  WHATSAPP_NUMBER: "201130482850",
+  WHATSAPP_TEXT: "اهلا Noble Investment، انا مهتم بوحدات ZED West في الشيخ زايد وعايز اعرف التفاصيل.",
+
+  // --- Engaz CRM (Land Page "ZED West", channel Facebook Ads) ---------
+  CRM_ENABLED: true,
+  CRM_ENDPOINT: "https://api.engazcrm.net/api/company3/save/ZEDWESTFB6b0a69a046f20?subdomain=nobleday",
+
+  // --- Meta Pixel (dataset "Noble Investment") -------------------------
+  PIXEL_ID: "1058988986807340"
+};
+</script>
+
+<!-- Meta Pixel. Loads fbevents.js when the host allows it; if the host
+     blocks it, the stub below just queues calls and nothing breaks. -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;t.onload=function(){f.__pixelLoaded=true};t.onerror=function(){f.__pixelLoaded=false};
+s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', SITE.PIXEL_ID);
+fbq('track', 'PageView');
+</script>
+
+<style>
+:root{
+  /* Layout idea: the brand cover turned into a page. Ice-blue paper, navy ink,
+     and the chamfered blocks of the Noble "n" as the only ornament. */
+  --navy:#001E50;        /* logo ink */
+  --navy-2:#0B2B66;      /* raised navy surfaces */
+  --ice:#E2F0FB;         /* brand background */
+  --ice-2:#C9DFF3;       /* lines and quiet fills on ice */
+  --paper:#FFFFFF;
+  --mist:#F4F8FC;        /* page background */
+  --slate:#4A5B7A;       /* secondary text, navy-biased grey */
+  --wa:#128C4B;          /* WhatsApp action (semantic, not the accent) */
+  --bad:#B3261E;
+  --font-display:"Alexandria","IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;
+  --font-body:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+  --wrap:1120px;
+  --r:14px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--mist);color:var(--navy);font-family:var(--font-body);font-size:17px;line-height:1.75;padding-bottom:76px}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--font-display);line-height:1.35;margin:0;text-wrap:balance;letter-spacing:0}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:20px}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.num{font-family:var(--font-display);font-variant-numeric:tabular-nums}
+:focus-visible{outline:3px solid #5B9BE6;outline-offset:2px;border-radius:6px}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 22px;border:0;border-radius:12px;font-family:var(--font-display);font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;transition:transform .15s ease,background-color .15s ease}
+.btn:active{transform:translateY(1px)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-2)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:#0E7A40}
+.btn-ghost{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+.btn-light{background:#fff;color:var(--navy)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-block{width:100%}
+
+/* ---------- header ---------- */
+.top{background:var(--ice)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;direction:ltr}
+.brand svg{width:34px;height:32px;flex:none}
+.brand b{display:block;font-family:var(--font-display);font-weight:800;font-size:19px;letter-spacing:.04em;line-height:1}
+.brand span{display:block;font-family:var(--font-display);font-weight:300;font-size:10.5px;letter-spacing:.34em;line-height:1;margin-top:5px}
+.top-wa{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-display);font-weight:700;font-size:14px;text-decoration:none;padding:9px 14px;border-radius:999px;background:#fff}
+.top-wa svg{width:18px;height:18px;color:var(--wa)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:var(--ice);overflow:hidden;isolation:isolate}
+.hero .wrap{display:grid;gap:28px;padding-block:0 44px}
+.hero-copy{margin-inline:-20px;padding:30px 20px 32px;color:#fff;background:linear-gradient(to bottom,rgba(0,30,80,.5),rgba(0,30,80,.8) 50%,rgba(0,30,80,.92)),url("assets/zed-hero.jpg") center 35%/cover no-repeat var(--navy)}
+.hero .hero-copy .eyebrow{color:#E3ECF8}
+.hero-copy .eyebrow i{background:#fff}
+.hero .hero-copy .sub{color:#EEF3FB}
+.hero-copy .hero-facts div{background:rgba(255,255,255,.95);color:var(--navy)}
+.hero-copy .btn-navy{background:#fff;color:var(--navy)}
+.hero-copy .btn-ghost{color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.eyebrow{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-family:var(--font-display);font-weight:500;font-size:13px;color:var(--slate)}
+.eyebrow i{width:5px;height:5px;background:var(--navy);display:inline-block;transform:rotate(45deg)}
+.hero h1{text-shadow:0 2px 18px rgba(0,20,58,.55);font-weight:800;font-size:clamp(30px,8.4vw,54px);margin-top:14px}
+.hero .lede{font-family:var(--font-display);font-weight:500;font-size:clamp(18px,4.6vw,24px);line-height:1.6;margin-top:10px}
+.hero .sub{color:var(--slate);margin-top:14px;max-width:34em}
+.hero-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px;max-width:520px}
+.hero-facts div{background:rgba(255,255,255,.8);border-radius:12px;padding:10px 12px;line-height:1.35}
+.hero-facts small{display:block;font-size:12.5px;color:var(--slate)}
+.hero-facts b{font-family:var(--font-display);font-weight:800;font-size:clamp(17px,4.6vw,22px)}
+.hero-facts em{font-style:normal;font-size:11.5px;color:var(--slate);display:block}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+
+/* ---------- lead form ---------- */
+.card{background:var(--paper);border-radius:18px;box-shadow:0 18px 40px -22px rgba(0,30,80,.45);overflow:hidden;scroll-margin-top:14px}
+.card-head{background:var(--navy);color:#fff;padding:18px 20px;padding-inline-end:68px;position:relative}
+.card-head h2{font-weight:700;font-size:20px}
+.card-head p{font-size:14.5px;opacity:.86;margin-top:4px;line-height:1.6}
+.card-head::after{content:"";position:absolute;left:0;bottom:0;width:54px;height:54px;background:var(--navy-2);clip-path:polygon(0 0,50% 0,100% 50%,100% 100%,0 100%)}
+form{padding:18px 20px 20px;display:grid;gap:14px}
+.field{display:grid;gap:6px}
+.field>label,.field>span.lbl{font-family:var(--font-display);font-weight:500;font-size:14px}
+input[type=text],input[type=tel],select{width:100%;min-height:50px;border:1.5px solid var(--ice-2);border-radius:10px;padding:10px 12px;font:inherit;font-size:16px;color:var(--navy);background:#fff;appearance:none;-webkit-appearance:none}
+select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23001E50' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:left 12px center;background-size:12px;padding-left:34px}
+input:focus,select:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px var(--ice)}
+.phone{display:grid;grid-template-columns:1fr 132px;gap:8px;direction:ltr}
+.phone select{direction:rtl;font-size:15px}
+.phone input{direction:ltr;text-align:left}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.chips label{position:relative;display:block}
+.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chips span{display:flex;align-items:center;justify-content:center;min-height:48px;border:1.5px solid var(--ice-2);border-radius:10px;font-family:var(--font-display);font-weight:500;font-size:15px;background:#fff}
+.chips input:checked+span{background:var(--navy);border-color:var(--navy);color:#fff}
+.chips input:focus-visible+span{outline:3px solid #5B9BE6;outline-offset:2px}
+.two{display:grid;gap:14px}
+.err{color:var(--bad);font-size:13.5px;line-height:1.5;min-height:0}
+.field.bad input,.field.bad select,.field.bad .chips span{border-color:var(--bad)}
+.fine{font-size:13px;color:var(--slate);line-height:1.6;text-align:center}
+.fine a{font-weight:600}
+.done{padding:26px 20px 24px;display:grid;gap:14px;text-align:center}
+.done h3{font-size:21px;font-weight:700}
+.done p{color:var(--slate);font-size:15.5px}
+.done .tick{width:56px;height:56px;margin-inline:auto;background:var(--ice);clip-path:polygon(0 0,60% 0,100% 40%,100% 100%,0 100%);display:grid;place-items:center}
+.done .tick svg{width:26px;height:26px}
+[hidden]{display:none!important}
+
+/* ---------- sections ---------- */
+section{padding-block:52px}
+.sec-head{display:grid;gap:8px;margin-bottom:26px}
+.sec-head h2{font-weight:800;font-size:clamp(25px,6.4vw,36px)}
+.sec-head p{color:var(--slate);max-width:38em}
+.mark{width:26px;height:26px;background:var(--navy);clip-path:polygon(0 0,55% 0,100% 45%,100% 100%,0 100%)}
+
+.why{display:grid;gap:12px}
+.why article{background:var(--paper);border-radius:var(--r);padding:20px;display:grid;gap:6px;border-inline-start:5px solid var(--navy)}
+.why h3{font-size:18px;font-weight:700}
+.why p{color:var(--slate);font-size:15.5px}
+
+/* project photos */
+figure{margin:0}
+.ph{position:relative;overflow:hidden;border-radius:var(--r);background:var(--ice)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shots{display:grid;gap:10px}
+.shots .lead{aspect-ratio:4/3}
+.shots .thumbs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.shots .thumbs figure{aspect-ratio:4/5}
+.shots-title{font-family:var(--font-display);font-weight:700;font-size:20px;margin:30px 0 12px;display:flex;align-items:center;gap:10px}
+.shots-title::before{content:"";width:14px;height:14px;background:var(--navy);clip-path:polygon(0 0,55% 0,100% 45%,100% 100%,0 100%)}
+.fin{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.fin figure{aspect-ratio:3/4}
+.fin figure.lead{grid-column:1/-1;aspect-ratio:4/3}
+.view{aspect-ratio:4/3;margin-top:22px;max-width:560px}
+
+/* price ledger: the one loud moment */
+.ledger{background:var(--navy);color:#fff;position:relative;overflow:hidden;isolation:isolate}
+.ledger::before{content:"";position:absolute;z-index:-1;left:-60px;top:-40px;width:300px;height:300px;background:var(--navy-2);clip-path:polygon(0 0,52% 0,100% 48%,100% 100%,0 100%)}
+.ledger .sec-head p{color:#B9CBE6}
+.ledger .mark{background:#fff}
+.rows{display:grid}
+.row{display:grid;grid-template-columns:1fr auto;align-items:end;gap:6px 16px;padding-block:20px;border-top:1px solid rgba(255,255,255,.2)}
+.row:last-child{border-bottom:1px solid rgba(255,255,255,.2)}
+.row h3{font-size:clamp(21px,5.6vw,28px);font-weight:700}
+.row .from{font-size:14px;color:#B9CBE6;display:block}
+.row .price{text-align:left;line-height:1.1;white-space:nowrap}
+.row .price b{font-family:var(--font-display);font-weight:800;font-size:clamp(44px,13vw,76px);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.row .price small{font-family:var(--font-display);font-weight:500;font-size:14px;color:#B9CBE6;margin-inline-start:6px}
+.ledger .note{margin-top:22px;color:#D6E3F5;font-size:15.5px;max-width:40em}
+.ledger .btn{margin-top:22px}
+
+/* decision */
+.decide{display:grid;gap:22px}
+.quote{font-family:var(--font-display);font-weight:800;font-size:clamp(28px,7.6vw,46px);line-height:1.4}
+.quote span{display:block;color:var(--slate);font-weight:500}
+.duo{display:grid;gap:12px}
+.duo article{background:var(--ice);border-radius:var(--r);padding:22px;display:grid;gap:8px}
+.duo .big{font-family:var(--font-display);font-weight:800;font-size:40px;line-height:1.1}
+.duo h3{font-size:19px;font-weight:700}
+.duo p{font-size:15.5px;color:#22365F}
+
+/* noble */
+.noble{background:var(--ice)}
+.noble-grid{display:grid;gap:24px;align-items:center}
+.noble img{border-radius:var(--r);width:100%;height:auto}
+.noble ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:14px}
+.noble li{display:grid;grid-template-columns:22px 1fr;gap:12px;align-items:start}
+.noble li i{width:16px;height:16px;margin-top:8px;background:var(--navy);clip-path:polygon(0 0,55% 0,100% 45%,100% 100%,0 100%)}
+.noble li b{font-family:var(--font-display);font-weight:700;display:block}
+.noble li span{color:#22365F;font-size:15.5px}
+.abroad{margin-top:22px;background:#fff;border-radius:var(--r);padding:16px 18px;font-family:var(--font-display);font-weight:500}
+
+/* faq */
+.faq{display:grid;gap:0;border-top:1px solid var(--ice-2);margin:0}
+.faq div{padding-block:18px;border-bottom:1px solid var(--ice-2);display:grid;gap:4px}
+.faq dt{font-family:var(--font-display);font-weight:700;font-size:17px}
+.faq dd{margin:0;color:var(--slate);font-size:15.5px;max-width:42em}
+
+/* final */
+.final{background:var(--navy);color:#fff;text-align:center;position:relative;overflow:hidden;isolation:isolate}
+.final::before{content:"";position:absolute;z-index:-1;right:-70px;bottom:-70px;width:280px;height:280px;background:var(--navy-2);clip-path:polygon(0 0,52% 0,100% 48%,100% 100%,0 100%)}
+.final h2{font-weight:800;font-size:clamp(26px,7vw,40px)}
+.final p{color:#D6E3F5;margin-top:10px}
+.final .hero-cta{justify-content:center}
+.final .tel{margin-top:18px;font-size:15px;color:#B9CBE6}
+.final .tel a{color:#fff;font-weight:600;text-decoration:none}
+
+footer{background:#00143A;color:#B9CBE6;padding-block:22px;font-size:13.5px;text-align:center;line-height:1.8}
+footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spacing:.04em}
+
+/* sticky bars */
+.dock{position:fixed;z-index:50;inset-inline:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px;background:rgba(255,255,255,.96);box-shadow:0 -8px 24px -14px rgba(0,30,80,.5)}
+.dock .btn{min-height:50px;padding:10px 12px;font-size:15px}
+.fab{display:none}
+
+@media (min-width:700px){
+  .why{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .duo{grid-template-columns:1fr 1fr}
+  .two{grid-template-columns:1fr 1fr}
+}
+@media (min-width:900px){
+  body{padding-bottom:0;font-size:18px}
+  .hero{background:linear-gradient(to left,rgba(0,30,80,.86),rgba(0,30,80,.66) 50%,rgba(0,30,80,.22)),url("assets/zed-hero.jpg") center 40%/cover no-repeat var(--navy)}
+  .hero .wrap{grid-template-columns:1.1fr .9fr;align-items:center;gap:48px;padding-block:52px 68px}
+  .hero-copy{margin:0;padding:0;background:none}
+  .shots{grid-template-columns:1.25fr 1fr}
+  .shots .lead{aspect-ratio:auto;height:100%}
+  .shots .thumbs figure{aspect-ratio:1/1}
+  .fin{grid-template-columns:2fr 1fr 1fr}
+  .fin figure{aspect-ratio:auto;height:100%}
+  .fin figure.lead{grid-column:auto;aspect-ratio:4/3;height:auto}
+  .view{max-width:none}
+  section{padding-block:76px}
+  .noble-grid{grid-template-columns:1fr 1fr;gap:48px}
+  .decide{grid-template-columns:.9fr 1.1fr;align-items:center;gap:48px}
+  .dock{display:none}
+  .fab{display:inline-flex;position:fixed;z-index:50;left:14px;bottom:22px;width:60px;height:60px;min-height:0;padding:0;border-radius:999px;box-shadow:0 14px 30px -12px rgba(0,0,0,.5)}
+  .fab svg{width:30px;height:30px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.300-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.100-.2.300-.7.800-.8 1-.2.200-.3.200-.5.100-.3-.1-1.100-.4-2-1.200-.7-.700-1.200-1.500-1.400-1.700-.1-.300 0-.400.100-.500l.4-.4c.1-.200.2-.300.3-.500.1-.200 0-.300 0-.500l-.8-1.800c-.2-.500-.4-.400-.6-.400h-.5c-.2 0-.4.100-.7.300-.2.300-.9.900-.9 2.200 0 1.300.9 2.500 1.100 2.700.1.200 1.800 2.800 4.400 3.900.6.300 1.100.400 1.500.500.6.200 1.200.200 1.600.100.500-.1 1.500-.6 1.700-1.200.2-.600.2-1.100.2-1.200-.100-.100-.300-.200-.500-.300z"/></symbol>
+  <symbol id="i-n" viewBox="0 0 352 326"><path fill="currentColor" d="M0 113h113v213H0zM113 0h126l113 113H113zM239 113h113v213H239z"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Noble Investment">
+      <svg aria-hidden="true"><use href="#i-n"/></svg>
+      <div><b>NOBLE</b><span>INVESTMENT</span></div>
+    </a>
+    <a class="top-wa js-wa" data-place="header" href="https://wa.me/201130482850" target="_blank" rel="noopener">
+      <svg aria-hidden="true"><use href="#i-wa"/></svg>واتساب
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-copy" role="img" aria-label="ساحة ZED West بالنوافير والابراج في الشيخ زايد">
+      <div class="eyebrow"><span class="ltr">ZED West</span><i></i><span>الشيخ زايد</span><i></i><span class="ltr">ORA Developments</span></div>
+      <h1>بتدور على شقة في الشيخ زايد؟</h1>
+      <p class="lede">اختار على اساس التفاصيل، مش اسم المشروع وبس.</p>
+      <p class="sub">وحدات <span class="ltr">ZED West</span> من <span class="ltr">ORA Developments</span> (م. نجيب ساويرس): تشطيب كامل بالتكييفات، وانظمة سداد حتى 10 سنين.</p>
+      <div class="hero-facts">
+        <div><small>استوديو تبدا من</small><b class="num">6.5</b><em>مليون جنيه</em></div>
+        <div><small>غرفة تبدا من</small><b class="num">8</b><em>مليون جنيه</em></div>
+        <div><small>غرفتين تبدا من</small><b class="num">11</b><em>مليون جنيه</em></div>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-navy" href="#lead">سجل اهتمامك</a>
+        <a class="btn btn-ghost js-wa" data-place="hero" href="https://wa.me/201130482850" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>كلمنا واتساب</a>
+      </div>
+    </div>
+
+    <!-- ================= LEAD FORM ================= -->
+    <div class="card" id="lead">
+      <div class="card-head">
+        <h2>سجل اهتمامك</h2>
+        <p>سيب بياناتك ومستشار من <span class="ltr">Noble Investment</span> هيكلمك بكل التفاصيل.</p>
+      </div>
+
+      <form id="lead-form" novalidate>
+        <div class="field" id="f-name">
+          <label for="lead-name">الاسم بالكامل</label>
+          <input type="text" id="lead-name" name="full_name" autocomplete="name" maxlength="80" placeholder="اكتب اسمك">
+          <div class="err" id="e-name" role="alert"></div>
+        </div>
+
+        <div class="field" id="f-phone">
+          <label for="lead-phone">رقم الموبايل</label>
+          <div class="phone">
+            <input type="tel" id="lead-phone" name="phone" inputmode="tel" autocomplete="tel-national" maxlength="16" placeholder="01xxxxxxxxx">
+            <select id="lead-code" name="country_code" aria-label="كود الدولة">
+              <option value="20" selected>مصر +20</option>
+              <option value="966">السعودية +966</option>
+              <option value="971">الامارات +971</option>
+              <option value="965">الكويت +965</option>
+              <option value="974">قطر +974</option>
+              <option value="973">البحرين +973</option>
+              <option value="968">عمان +968</option>
+              <option value="962">الاردن +962</option>
+              <option value="1">امريكا / كندا +1</option>
+              <option value="44">بريطانيا +44</option>
+              <option value="49">المانيا +49</option>
+              <option value="other">كود تاني</option>
+            </select>
+          </div>
+          <input type="tel" id="lead-code-other" name="country_code_other" inputmode="numeric" maxlength="5" placeholder="اكتب كود الدولة، مثال: 33" aria-label="كود الدولة" style="direction:ltr;text-align:left" hidden>
+          <div class="err" id="e-phone" role="alert"></div>
+        </div>
+
+        <div class="field" id="f-unit">
+          <span class="lbl" id="unit-lbl">نوع الوحدة</span>
+          <div class="chips" role="radiogroup" aria-labelledby="unit-lbl">
+            <label><input type="radio" name="unit_type" id="unit-studio" value="استوديو"><span>استوديو</span></label>
+            <label><input type="radio" name="unit_type" id="unit-1br" value="غرفة"><span>غرفة</span></label>
+            <label><input type="radio" name="unit_type" id="unit-2br" value="غرفتين"><span>غرفتين</span></label>
+          </div>
+          <div class="err" id="e-unit" role="alert"></div>
+        </div>
+
+        <div class="two">
+          <div class="field" id="f-budget">
+            <label for="lead-budget">الميزانية</label>
+            <select id="lead-budget" name="budget">
+              <option value="" selected>اختار</option>
+              <option>من 6.5 الى 8 مليون جنيه</option>
+              <option>من 8 الى 11 مليون جنيه</option>
+              <option>من 11 الى 15 مليون جنيه</option>
+              <option>اكتر من 15 مليون جنيه</option>
+            </select>
+            <div class="err" id="e-budget" role="alert"></div>
+          </div>
+          <div class="field" id="f-time">
+            <label for="lead-time">افضل وقت للاتصال</label>
+            <select id="lead-time" name="best_time">
+              <option value="" selected>اختار</option>
+              <option>الصبح (9 - 12)</option>
+              <option>بعد الضهر (12 - 5)</option>
+              <option>بالليل (5 - 10)</option>
+              <option>اي وقت</option>
+            </select>
+            <div class="err" id="e-time" role="alert"></div>
+          </div>
+        </div>
+
+        <button class="btn btn-navy btn-block" type="submit" id="lead-submit">ابعت بياناتي</button>
+        <p class="fine">او كلمنا مباشرة على <a class="js-wa" data-place="form" href="https://wa.me/201130482850" target="_blank" rel="noopener">واتساب</a>. لو انت برا مصر، نقدر نتابع معاك اونلاين.</p>
+      </form>
+
+      <!-- success: CRM received the lead -->
+      <div class="done" id="done-crm" hidden tabindex="-1">
+        <div class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.500" fill="none" stroke="#001E50" stroke-width="3"/></svg></div>
+        <h3>تم تسجيل بياناتك</h3>
+        <p>مستشار من <span class="ltr">Noble Investment</span> هيتواصل معاك في الوقت اللي اخترته. لو حابب ترد اسرع، كمل معانا على واتساب.</p>
+        <a class="btn btn-wa btn-block js-wa js-wa-lead" data-place="success" href="https://wa.me/201130482850" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>كمل على واتساب</a>
+      </div>
+
+      <!-- fallback: CRM not reachable from this host, send via WhatsApp -->
+      <div class="done" id="done-wa" hidden tabindex="-1">
+        <div class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.500" fill="none" stroke="#001E50" stroke-width="3"/></svg></div>
+        <h3>بياناتك جاهزة. فاضل خطوة واحدة</h3>
+        <p>اضغط الزرار وابعت الرسالة الجاهزة على واتساب، ومستشار من <span class="ltr">Noble Investment</span> هيرد عليك.</p>
+        <a class="btn btn-wa btn-block js-wa js-wa-lead" data-place="fallback" data-lead="1" href="https://wa.me/201130482850" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>ابعت بياناتي على واتساب</a>
+        <button class="btn btn-ghost btn-block" type="button" id="edit-again">عدل البيانات</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= WHY ZED WEST ================= -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="mark" aria-hidden="true"></div>
+      <h2>ليه <span class="ltr">ZED West</span>؟</h2>
+      <p>اربع تفاصيل بتفرق في القرار، قبل اسم المشروع.</p>
+    </div>
+    <div class="why">
+      <article><h3>مطور معروف</h3><p>المشروع من <span class="ltr">ORA Developments</span>، شركة المهندس نجيب ساويرس.</p></article>
+      <article><h3>في الشيخ زايد</h3><p>المشروع في مدينة الشيخ زايد.</p></article>
+      <article><h3>تشطيب كامل بالتكييفات</h3><p>الوحدة بتتسلم متشطبة بالكامل ومعاها التكييفات.</p></article>
+      <article><h3>سداد حتى 10 سنين</h3><p>انظمة تقسيط توصل لحد 10 سنين.</p></article>
+    </div>
+    <h3 class="shots-title">تشطيب كامل بالتكييفات</h3>
+    <div class="fin">
+      <figure class="ph lead"><img src="assets/zed-fin-1.jpg" alt="ريسبشن وسفرة متشطبين بالكامل في ZED West وفتحات التكييف ظاهرة في السقف" width="1280" height="960" loading="lazy" decoding="async"></figure>
+      <figure class="ph"><img src="assets/zed-fin-2.jpg" alt="غرفة نوم متشطبة بشبابيك كبيرة واطلالة على المدينة في ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
+      <figure class="ph"><img src="assets/zed-fin-3.jpg" alt="حمام متشطب بالكامل في ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECT PHOTOS ================= -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head" style="margin-bottom:0">
+      <div class="mark" aria-hidden="true"></div>
+      <h2>صور من <span class="ltr">ZED West</span></h2>
+      <p>صور حقيقية من المشروع، من برا ومن جوه.</p>
+    </div>
+
+    <h3 class="shots-title">المباني والمساحات الخضرا</h3>
+    <div class="shots">
+      <figure class="ph lead"><img src="assets/zed-ext-1.jpg" alt="مباني ZED West السكنية البيضا حوالين ساحة واسعة تحت سما زرقا" width="1280" height="963" loading="lazy" decoding="async"></figure>
+      <div class="thumbs">
+        <figure class="ph"><img src="assets/zed-ext-2.jpg" alt="برج القوس المميز في ZED West والنخل قدامه" width="720" height="960" loading="lazy" decoding="async"></figure>
+        <figure class="ph"><img src="assets/zed-ext-3.jpg" alt="مساحة خضرا واسعة قدام مباني ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
+        <figure class="ph"><img src="assets/zed-ext-4.jpg" alt="ابراج ZED West وحديقة فيها تراك للجري" width="960" height="720" loading="lazy" decoding="async"></figure>
+        <figure class="ph"><img src="assets/zed-ext-5.jpg" alt="برج القوس في ZED West من الساحة" width="720" height="960" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+
+    <h3 class="shots-title">من جوه</h3>
+    <div class="shots">
+      <figure class="ph lead"><img src="assets/zed-int-1.jpg" alt="ريسبشن مفتوح على بلكونة باطلالة على المدينة في ZED West" width="1280" height="960" loading="lazy" decoding="async"></figure>
+      <div class="thumbs">
+        <figure class="ph"><img src="assets/zed-int-2.jpg" alt="ريسبشن بسقف عالي وشبابيك من الارض للسقف في ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
+        <figure class="ph"><img src="assets/zed-int-3.jpg" alt="سفرة بسقف عالي وشبابيك كبيرة واطلالة على المدينة في ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
+        <figure class="ph"><img src="assets/zed-int-4.jpg" alt="لوبي بحوايط رخام وقعدة انتظار في ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
+        <figure class="ph"><img src="assets/zed-int-5.jpg" alt="غرفة نوم بالوان هادية واطلالة على المدينة في ZED West" width="960" height="720" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= UNITS + PRICES ================= -->
+<section class="ledger">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="mark" aria-hidden="true"></div>
+      <h2>الوحدات والاسعار</h2>
+      <p>الاسعار بالمليون جنيه، وكلها "تبدا من".</p>
+    </div>
+    <div class="rows">
+      <div class="row"><div><h3>استوديو</h3><span class="from">تبدا من</span></div><div class="price"><b>6.5</b><small>مليون جنيه</small></div></div>
+      <div class="row"><div><h3>غرفة نوم واحدة</h3><span class="from">تبدا من</span></div><div class="price"><b>8</b><small>مليون جنيه</small></div></div>
+      <div class="row"><div><h3>غرفتين نوم</h3><span class="from">تبدا من</span></div><div class="price"><b>11</b><small>مليون جنيه</small></div></div>
+    </div>
+    <p class="note">المساحات، المقدم، ومواعيد الاستلام: المستشار هيشاركها معاك بالتفصيل حسب الوحدة اللي تناسبك.</p>
+    <a class="btn btn-light" href="#lead">اطلب التفاصيل</a>
+  </div>
+</section>
+
+<!-- ================= PAYMENT + HOTEL MANAGEMENT ================= -->
+<section>
+  <div class="wrap decide">
+    <div>
+      <p class="quote">امتلاك العقار قرار.<span>إدارته قرار تاني.</span></p>
+      <figure class="ph view"><img src="assets/zed-view-1.jpg" alt="بلكونة في ZED West وقت الغروب باطلالة على الحديقة" width="1280" height="960" loading="lazy" decoding="async"></figure>
+    </div>
+    <div class="duo">
+      <article>
+        <div class="big num">10 <span style="font-size:18px;font-weight:500">سنين</span></div>
+        <h3>انظمة سداد مريحة</h3>
+        <p>تقسيط حتى 10 سنين. قيمة المقدم وتفاصيل الاقساط هتعرفها من المستشار.</p>
+      </article>
+      <article>
+        <div class="big ltr" style="justify-self:start">OBM</div>
+        <h3>ادارة فندقية اختيارية</h3>
+        <p>لو مش عايز تدير الوحدة بنفسك، تقدر تختار الادارة الفندقية من <span class="ltr">OBM</span>. والاختيار ليك.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY NOBLE ================= -->
+<section class="noble">
+  <div class="wrap noble-grid">
+    <img src="assets/brand-banner.jpg" alt="Noble Investment - Because Your Investment Should Be Noble" width="960" height="356">
+    <div>
+      <div class="sec-head" style="margin-bottom:0">
+        <div class="mark" aria-hidden="true"></div>
+        <h2>ليه <span class="ltr">Noble Investment</span>؟</h2>
+        <p><span class="ltr">Noble Investment | Real Estate Advisory</span></p>
+      </div>
+      <ul>
+        <li><i aria-hidden="true"></i><div><b>مستشار، مش مجرد بياع</b><span>بنشرح لك التفاصيل اللي بتفرق: المساحات، المقدم، ومواعيد الاستلام.</span></div></li>
+        <li><i aria-hidden="true"></i><div><b>مقارنة على اساس واضح</b><span>بنساعدك تختار الوحدة اللي تناسب ميزانيتك وهدفك، سكن او استثمار.</span></div></li>
+        <li><i aria-hidden="true"></i><div><b>تواصل سهل</b><span>مكالمة في الوقت اللي يناسبك، او واتساب مباشر.</span></div></li>
+      </ul>
+      <p class="abroad">لو انت برا مصر، نقدر نتابع معاك اونلاين.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="mark" aria-hidden="true"></div>
+      <h2>اسئلة بتتسال كتير</h2>
+    </div>
+    <dl class="faq">
+      <div><dt>مين المطور بتاع <span class="ltr">ZED West</span>؟</dt><dd><span class="ltr">ORA Developments</span>، شركة المهندس نجيب ساويرس.</dd></div>
+      <div><dt>المشروع فين؟</dt><dd>في مدينة الشيخ زايد.</dd></div>
+      <div><dt>الاسعار بتبدا من كام؟</dt><dd>الاستوديو يبدا من 6.5 مليون جنيه، الغرفة من 8 مليون، والغرفتين من 11 مليون.</dd></div>
+      <div><dt>الوحدات بتتسلم متشطبة؟</dt><dd>ايوه، تشطيب كامل بالتكييفات.</dd></div>
+      <div><dt>ايه نظام السداد؟</dt><dd>فيه انظمة تقسيط حتى 10 سنين. المقدم وتفاصيل الاقساط المستشار هيوضحها لك.</dd></div>
+      <div><dt>يعني ايه ادارة فندقية؟ وهل هي اجبارية؟</dt><dd>هي خدمة اختيارية من <span class="ltr">OBM</span> لادارة الوحدة. تختارها لو حابب، ومش اجبارية.</dd></div>
+      <div><dt>انا برا مصر، ينفع اتابع معاكم؟</dt><dd>ايوه، نقدر نتابع معاك اونلاين. اختار كود بلدك في الفورم او كلمنا واتساب.</dd></div>
+      <div><dt>المساحات ومواعيد الاستلام ايه؟</dt><dd>بتختلف حسب الوحدة. سجل بياناتك والمستشار هيبعت لك التفاصيل.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+<section class="final">
+  <div class="wrap">
+    <h2>خد قرارك على اساس التفاصيل</h2>
+    <p>سجل اهتمامك بوحدات <span class="ltr">ZED West</span>، ومستشار من <span class="ltr">Noble Investment</span> هيكلمك.</p>
+    <div class="hero-cta">
+      <a class="btn btn-light" href="#lead">سجل اهتمامك</a>
+      <a class="btn btn-wa js-wa" data-place="final" href="https://wa.me/201130482850" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>كلمنا واتساب</a>
+    </div>
+    <p class="tel">او اتصل بينا: <a class="ltr" href="tel:+201130482850">0113 048 2850</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>NOBLE INVESTMENT | Real Estate Advisory</b><br>
+    <span class="ltr">Because Your Investment Should Be Noble.</span><br>
+    الاسعار المذكورة اسعار بداية وقابلة للتغيير. التفاصيل النهائية مع المستشار.
+  </div>
+</footer>
+
+<!-- sticky: mobile dock + desktop WhatsApp button -->
+<div class="dock">
+  <a class="btn btn-navy" href="#lead">سجل اهتمامك</a>
+  <a class="btn btn-wa js-wa" data-place="dock" href="https://wa.me/201130482850" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>واتساب</a>
+</div>
+<a class="btn btn-wa fab js-wa" data-place="fab" href="https://wa.me/201130482850" target="_blank" rel="noopener" aria-label="كلمنا واتساب" title="كلمنا واتساب"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+
+<!-- =====================================================================
+     EDIT HERE (2/2): nothing below normally needs changing.
+     ===================================================================== -->
+<script>
+(function(){
+  "use strict";
+  var $ = function(id){ return document.getElementById(id); };
+  var WA_BASE = "https://wa.me/" + SITE.WHATSAPP_NUMBER + "?text=";
+  var lastLeadText = "";
+
+  /* ---- Meta Pixel helper: never throws ---- */
+  function track(name, params, custom){
+    try { if (window.fbq) window.fbq(custom ? "trackCustom" : "track", name, params || {}); } catch(e){}
+  }
+
+  /* ---- WhatsApp links ---- */
+  function waHref(text){ return WA_BASE + encodeURIComponent(text); }
+  var waLinks = document.querySelectorAll(".js-wa");
+  for (var i = 0; i < waLinks.length; i++){
+    waLinks[i].href = waHref(SITE.WHATSAPP_TEXT);
+    waLinks[i].addEventListener("click", function(){
+      var place = this.getAttribute("data-place") || "";
+      track("Contact", { content_name: "ZED West", method: "whatsapp", placement: place });
+      track("WhatsAppClick", { placement: place }, true);
+      if (this.getAttribute("data-lead") === "1" && !this._leadFired){
+        this._leadFired = true;
+        track("Lead", { content_name: "ZED West", lead_channel: "whatsapp" });
+      }
+    });
+  }
+
+  /* ---- form ---- */
+  var form = $("lead-form"), codeSel = $("lead-code"), codeOther = $("lead-code-other");
+  codeSel.addEventListener("change", function(){
+    var other = codeSel.value === "other";
+    codeOther.hidden = !other;
+    $("lead-phone").placeholder = codeSel.value === "20" ? "01xxxxxxxxx" : "رقم الموبايل";
+    if (other) codeOther.focus();
+  });
+
+  function toLatinDigits(s){
+    return String(s).replace(/[٠-٩]/g, function(d){ return d.charCodeAt(0) - 0x0660; })
+                    .replace(/[۰-۹]/g, function(d){ return d.charCodeAt(0) - 0x06F0; });
+  }
+  function setErr(field, msg){
+    $("f-" + field).classList.toggle("bad", !!msg);
+    $("e-" + field).textContent = msg || "";
+  }
+
+  function readForm(){
+    var errs = 0, first = null;
+    function fail(field, msg, el){ setErr(field, msg); errs++; if (!first) first = el; }
+
+    var name = $("lead-name").value.replace(/\s+/g, " ").trim();
+    if (name.length < 3) fail("name", "اكتب اسمك بالكامل.", $("lead-name")); else setErr("name", "");
+
+    var code = codeSel.value === "other" ? toLatinDigits(codeOther.value).replace(/\D/g, "") : codeSel.value;
+    var phone = toLatinDigits($("lead-phone").value).replace(/\D/g, "");
+    var phoneMsg = "";
+    if (!code || code.length > 4) phoneMsg = "اكتب كود الدولة بالارقام، مثال: 33.";
+    else {
+      if (phone.indexOf("00" + code) === 0) phone = phone.slice(2 + code.length);
+      else if (phone.indexOf(code) === 0 && phone.length > 10) phone = phone.slice(code.length);
+      phone = phone.replace(/^0+/, "");
+      if (code === "20"){
+        if (!/^1[0125]\d{8}$/.test(phone)) phoneMsg = "رقم الموبايل المصري لازم يكون 11 رقم ويبدا بـ 010 او 011 او 012 او 015.";
+      } else if (phone.length < 6 || phone.length > 12){
+        phoneMsg = "راجع رقم الموبايل، واكتبه من غير كود الدولة.";
+      }
+    }
+    if (phoneMsg) fail("phone", phoneMsg, $("lead-phone")); else setErr("phone", "");
+
+    var unitEl = form.querySelector('input[name="unit_type"]:checked');
+    if (!unitEl) fail("unit", "اختار نوع الوحدة.", $("unit-studio")); else setErr("unit", "");
+
+    var budget = $("lead-budget").value;
+    if (!budget) fail("budget", "اختار الميزانية.", $("lead-budget")); else setErr("budget", "");
+
+    var time = $("lead-time").value;
+    if (!time) fail("time", "اختار افضل وقت للاتصال.", $("lead-time")); else setErr("time", "");
+
+    if (errs){ if (first) first.focus(); return null; }
+    return { name: name, code: code, phone: phone, mobile: "+" + code + phone,
+             unit: unitEl.value, budget: budget, time: time };
+  }
+
+  function utmNote(){
+    try {
+      var q = new URLSearchParams(location.search), out = [];
+      ["utm_source", "utm_medium", "utm_campaign", "utm_content"].forEach(function(k){
+        var v = q.get(k); if (v) out.push(k + "=" + v.slice(0, 80));
+      });
+      return out.join(" ");
+    } catch(e){ return ""; }
+  }
+
+  /* Sends the lead to Engaz CRM. Resolves true when the request left the
+     browser, false when the host page blocks it (then WhatsApp takes over). */
+  function sendToCRM(d){
+    if (!SITE.CRM_ENABLED || !SITE.CRM_ENDPOINT || !window.fetch) return Promise.resolve(false);
+    var note = "ZED West landing page | نوع الوحدة: " + d.unit + " | الميزانية: " + d.budget +
+               " | افضل وقت للاتصال: " + d.time;
+    var utm = utmNote(); if (utm) note += " | " + utm;
+    var body = new URLSearchParams();
+    body.set("full_name", d.name);
+    body.set("mobile", d.mobile);
+    body.set("email", "");
+    // Engaz stores only full_name, mobile, email and budget from this endpoint
+    // (checked with the test lead), so unit type and call time ride along in
+    // the Budget field where the sales rep sees them on the lead card.
+    body.set("budget", d.budget + " | " + d.unit + " | اتصال: " + d.time);
+    body.set("unit_type", d.unit);
+    body.set("best_time_to_call", d.time);
+    body.set("notes", note);
+    var ctl = window.AbortController ? new AbortController() : null;
+    var timer = ctl ? setTimeout(function(){ ctl.abort(); }, 9000) : null;
+    return fetch(SITE.CRM_ENDPOINT, { method: "POST", mode: "no-cors", body: body, signal: ctl ? ctl.signal : undefined })
+      .then(function(){ clearTimeout(timer); return true; })
+      .catch(function(){ clearTimeout(timer); return false; });
+  }
+
+  function leadMessage(d){
+    return "اهلا Noble Investment، انا مهتم بوحدات ZED West في الشيخ زايد.\n" +
+           "الاسم: " + d.name + "\n" +
+           "الموبايل: " + d.mobile + "\n" +
+           "نوع الوحدة: " + d.unit + "\n" +
+           "الميزانية: " + d.budget + "\n" +
+           "افضل وقت للاتصال: " + d.time;
+  }
+
+  function show(panel){
+    form.hidden = panel !== "form";
+    $("done-crm").hidden = panel !== "crm";
+    $("done-wa").hidden = panel !== "wa";
+    if (panel !== "form"){ var el = $("done-" + panel); el.focus({ preventScroll: true }); $("lead").scrollIntoView({ block: "nearest" }); }
+  }
+
+  form.addEventListener("submit", function(ev){
+    ev.preventDefault();
+    var d = readForm();
+    if (!d) return;
+    var btn = $("lead-submit");
+    btn.disabled = true; btn.textContent = "جاري الارسال...";
+    lastLeadText = leadMessage(d);
+    var leadLinks = document.querySelectorAll(".js-wa-lead");
+    for (var k = 0; k < leadLinks.length; k++) leadLinks[k].href = waHref(lastLeadText);
+
+    sendToCRM(d).then(function(sent){
+      btn.disabled = false; btn.textContent = "ابعت بياناتي";
+      if (sent){
+        track("Lead", { content_name: "ZED West", lead_channel: "crm_form", unit_type: d.unit });
+        show("crm");
+      } else {
+        show("wa");
+      }
+    });
+  });
+
+  $("edit-again").addEventListener("click", function(){ show("form"); $("lead-name").focus(); });
+})();
+</script>
+</body>
+</html>
