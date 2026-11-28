@@ -445,6 +445,12 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
           <div class="err" id="e-phone" role="alert"></div>
         </div>
 
+        <div class="field" id="f-job">
+          <label for="lead-job">الوظيفة</label>
+          <input type="text" id="lead-job" name="job_title" autocomplete="organization-title" maxlength="60" placeholder="مثال: مهندس، دكتور، صاحب شركة" aria-required="true">
+          <div class="err" id="e-job" role="alert"></div>
+        </div>
+
         <div class="field" id="f-unit">
           <span class="lbl" id="unit-lbl">نوع الوحدة</span>
           <div class="chips" role="radiogroup" aria-labelledby="unit-lbl">
@@ -782,6 +788,9 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
     }
     if (phoneMsg) fail("phone", phoneMsg, $("lead-phone")); else setErr("phone", "");
 
+    var job = $("lead-job").value.replace(/\s+/g, " ").trim();
+    if (job.length < 2) fail("job", "اكتب وظيفتك.", $("lead-job")); else setErr("job", "");
+
     var unitEl = form.querySelector('input[name="unit_type"]:checked');
     if (!unitEl) fail("unit", "اختار نوع الوحدة.", $("unit-studio")); else setErr("unit", "");
 
@@ -793,7 +802,7 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
 
     if (errs){ if (first) first.focus(); return null; }
     return { name: name, code: code, phone: phone, mobile: "+" + code + phone,
-             unit: unitEl.value, budget: budget, time: time };
+             job: job, unit: unitEl.value, budget: budget, time: time };
   }
 
   function utmNote(){
@@ -810,7 +819,7 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
      browser, false when the host page blocks it (then WhatsApp takes over). */
   function sendToCRM(d){
     if (!SITE.CRM_ENABLED || !SITE.CRM_ENDPOINT || !window.fetch) return Promise.resolve(false);
-    var note = "ZED West landing page | نوع الوحدة: " + d.unit + " | الميزانية: " + d.budget +
+    var note = "ZED West landing page | الوظيفة: " + d.job + " | نوع الوحدة: " + d.unit + " | الميزانية: " + d.budget +
                " | افضل وقت للاتصال: " + d.time;
     var utm = utmNote(); if (utm) note += " | " + utm;
     var body = new URLSearchParams();
@@ -820,7 +829,8 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
     // Engaz stores only full_name, mobile, email and budget from this endpoint
     // (checked with the test lead), so unit type and call time ride along in
     // the Budget field where the sales rep sees them on the lead card.
-    body.set("budget", d.budget + " | " + d.unit + " | اتصال: " + d.time);
+    body.set("budget", d.budget + " | " + d.unit + " | الوظيفة: " + d.job + " | اتصال: " + d.time);
+    body.set("job_title", d.job);
     body.set("unit_type", d.unit);
     body.set("best_time_to_call", d.time);
     body.set("notes", note);
@@ -835,6 +845,7 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
     return "اهلا Noble Investment، انا مهتم بوحدات ZED West في الشيخ زايد.\n" +
            "الاسم: " + d.name + "\n" +
            "الموبايل: " + d.mobile + "\n" +
+           "الوظيفة: " + d.job + "\n" +
            "نوع الوحدة: " + d.unit + "\n" +
            "الميزانية: " + d.budget + "\n" +
            "افضل وقت للاتصال: " + d.time;
