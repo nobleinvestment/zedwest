@@ -3,11 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ZED West | Noble Investment</title>
-<meta name="description" content="وحدات ZED West في الشيخ زايد من ORA Developments. تشطيب كامل بالتكييفات وتقسيط حتى 10 سنين. سجل اهتمامك مع Noble Investment.">
+<title>ZED West الشيخ زايد | شقق متشطبة وتقسيط حتى 10 سنين | Noble Investment</title>
+<meta name="description" content="وحدات ZED West في الشيخ زايد من ORA Developments (م. نجيب ساويرس). استوديو من 6.5 مليون جنيه، تشطيب كامل بالتكييفات وتقسيط حتى 10 سنين. سجل اهتمامك مع Noble Investment.">
+<link rel="canonical" href="https://nobleinvestment.github.io/zedwest/">
+<meta name="theme-color" content="#E2F0FB">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-40 -53 432 432'%3E%3Cpath fill='%23001E50' d='M0 113h113v213H0zM113 0h126l113 113H113zM239 113h113v213H239z'/%3E%3C/svg%3E">
+
+<!-- Link preview (WhatsApp / Facebook / X) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="Noble Investment">
+<meta property="og:url" content="https://nobleinvestment.github.io/zedwest/">
+<meta property="og:title" content="ZED West من ساويرس.. استلم شقتك متشطبة وقسط على 10 سنين">
+<meta property="og:description" content="في الشيخ زايد من ORA Developments. استوديو من 6.5 مليون جنيه، تشطيب كامل بالتكييفات. سجل اهتمامك مع Noble Investment.">
+<meta property="og:image" content="https://nobleinvestment.github.io/zedwest/assets/zed-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ابراج ZED West في الشيخ زايد">
+<meta name="twitter:card" content="summary_large_image">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" type="image/webp" href="assets/zed-hero-m.webp" media="(max-width:899px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="assets/zed-hero.webp" media="(min-width:900px)" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
 
 <!-- =====================================================================
      EDIT HERE (1/2): SETTINGS
@@ -46,6 +66,26 @@ fbq('init', SITE.PIXEL_ID);
 fbq('track', 'PageView');
 </script>
 
+<!-- Photos load as light .webp files. If a .webp is missing on the server,
+     the page falls back to the original .jpg by itself. -->
+<script>
+(function(){
+  var probe = new Image();
+  probe.onerror = function(){ document.documentElement.className += " jpg-only"; };
+  probe.src = window.matchMedia && window.matchMedia("(min-width:900px)").matches ? "assets/zed-hero.webp" : "assets/zed-hero-m.webp";
+  document.addEventListener("error", function(ev){
+    var img = ev.target;
+    if (!img || img.tagName !== "IMG" || img._jpgFallback) return;
+    var pic = img.parentNode;
+    if (!pic || pic.tagName !== "PICTURE") return;
+    img._jpgFallback = true;
+    var src = pic.querySelectorAll("source");
+    for (var i = 0; i < src.length; i++) pic.removeChild(src[i]);
+    img.src = img.getAttribute("src");
+  }, true);
+})();
+</script>
+
 <style>
 :root{
   /* Layout idea: the brand cover turned into a page. Ice-blue paper, navy ink,
@@ -67,13 +107,15 @@ fbq('track', 'PageView');
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--mist);color:var(--navy);font-family:var(--font-body);font-size:17px;line-height:1.75;padding-bottom:76px}
+body{margin:0;background:var(--mist);color:var(--navy);font-family:var(--font-body);font-size:17px;line-height:1.75}
 img{max-width:100%;display:block}
 a{color:inherit}
 h1,h2,h3{font-family:var(--font-display);line-height:1.35;margin:0;text-wrap:balance;letter-spacing:0}
 p{margin:0}
 .wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:20px}
 .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.skip{position:absolute;inset-inline-start:12px;top:-80px;z-index:100;background:var(--navy);color:#fff;padding:12px 18px;border-radius:10px;font-family:var(--font-display);font-weight:700;font-size:15px;text-decoration:none}
+.skip:focus{top:12px}
 .num{font-family:var(--font-display);font-variant-numeric:tabular-nums}
 :focus-visible{outline:3px solid #5B9BE6;outline-offset:2px;border-radius:6px}
 
@@ -98,12 +140,15 @@ p{margin:0}
 .brand span{display:block;font-family:var(--font-display);font-weight:300;font-size:10.5px;letter-spacing:.34em;line-height:1;margin-top:5px}
 .top-wa{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-display);font-weight:700;font-size:14px;text-decoration:none;padding:9px 14px;border-radius:999px;background:#fff}
 .top-wa svg{width:18px;height:18px;color:var(--wa)}
-.top nav{display:none}
+.top nav,.top-cta{display:none}
+.top-act{display:flex;align-items:center;gap:10px}
 
 /* ---------- hero ---------- */
 .hero{position:relative;background:var(--ice);overflow:hidden;isolation:isolate}
 .hero .wrap{display:grid;gap:28px;padding-block:0 44px}
-.hero-copy{margin-inline:-20px;padding:30px 20px 32px;color:#fff;background:linear-gradient(to bottom,rgba(0,30,80,.5),rgba(0,30,80,.8) 50%,rgba(0,30,80,.92)),url("assets/zed-hero.jpg") center 35%/cover no-repeat var(--navy)}
+.hero-copy{margin-inline:-20px;padding:26px 20px 30px;color:#fff;background:linear-gradient(to bottom,rgba(0,30,80,.46),rgba(0,30,80,.78) 46%,rgba(0,30,80,.93)),url("assets/zed-hero.jpg") center 35%/cover no-repeat var(--navy)}
+.hero-copy{background-image:linear-gradient(to bottom,rgba(0,30,80,.46),rgba(0,30,80,.78) 46%,rgba(0,30,80,.93)),image-set(url("assets/zed-hero-m.webp") type("image/webp"),url("assets/zed-hero.jpg") type("image/jpeg"))}
+.jpg-only .hero-copy{background-image:linear-gradient(to bottom,rgba(0,30,80,.46),rgba(0,30,80,.78) 46%,rgba(0,30,80,.93)),url("assets/zed-hero.jpg")}
 .hero .hero-copy .eyebrow{color:#E3ECF8}
 .hero-copy .eyebrow i{background:#fff}
 .hero .hero-copy .sub{color:#EEF3FB}
@@ -113,14 +158,15 @@ p{margin:0}
 .eyebrow{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-family:var(--font-display);font-weight:500;font-size:13px;color:var(--slate)}
 .eyebrow i{width:5px;height:5px;background:var(--navy);display:inline-block;transform:rotate(45deg)}
 .hero h1{text-shadow:0 2px 18px rgba(0,20,58,.55);font-weight:800;font-size:clamp(30px,8.4vw,54px);margin-top:14px}
-.hero .lede{font-family:var(--font-display);font-weight:500;font-size:clamp(18px,4.6vw,24px);line-height:1.6;margin-top:10px}
+.hero .lede{font-family:var(--font-display);font-weight:500;font-size:clamp(17px,4.4vw,22px);line-height:1.65;margin-top:10px;text-wrap:pretty}
 .hero .sub{color:var(--slate);margin-top:14px;max-width:34em}
 .hero-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px;max-width:520px}
 .hero-facts div{background:rgba(255,255,255,.8);border-radius:12px;padding:10px 12px;line-height:1.35}
-.hero-facts small{display:block;font-size:12.5px;color:var(--slate)}
+.hero-facts small{display:block;font-size:12.5px;color:var(--slate);white-space:nowrap}
 .hero-facts b{font-family:var(--font-display);font-weight:800;font-size:clamp(17px,4.6vw,22px)}
-.hero-facts em{font-style:normal;font-size:11.5px;color:var(--slate);display:block}
-.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.hero-facts em{font-style:normal;font-size:12px;color:var(--slate);display:block}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;max-width:520px}
+.hero-cta .btn{flex:1 1 150px;padding-inline:12px}
 
 /* ---------- lead form ---------- */
 .card{background:var(--paper);border-radius:18px;box-shadow:0 18px 40px -22px rgba(0,30,80,.45);overflow:hidden;scroll-margin-top:14px}
@@ -133,8 +179,11 @@ form{padding:18px 20px 20px;display:grid;gap:14px}
 .field>label,.field>span.lbl{font-family:var(--font-display);font-weight:500;font-size:14px}
 input[type=text],input[type=tel],select{width:100%;min-height:50px;border:1.5px solid var(--ice-2);border-radius:10px;padding:10px 12px;font:inherit;font-size:16px;color:var(--navy);background:#fff;appearance:none;-webkit-appearance:none}
 select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23001E50' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:left 12px center;background-size:12px;padding-left:34px}
+input::placeholder{color:#7C8BA6;opacity:1}
 input:focus,select:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px var(--ice)}
-.phone{display:grid;grid-template-columns:1fr 132px;gap:8px;direction:ltr}
+#lead-submit{min-height:56px;font-size:17px}
+#lead-submit:disabled{opacity:.7;cursor:progress}
+.phone{display:grid;grid-template-columns:136px 1fr;gap:8px;direction:ltr}
 .phone select{direction:rtl;font-size:15px}
 .phone input{direction:ltr;text-align:left}
 .chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
@@ -145,6 +194,7 @@ input:focus,select:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 
 .chips input:focus-visible+span{outline:3px solid #5B9BE6;outline-offset:2px}
 .two{display:grid;gap:14px}
 .err{color:var(--bad);font-size:13.5px;line-height:1.5;min-height:0}
+.err:empty{display:none}
 .field.bad input,.field.bad select,.field.bad .chips span{border-color:var(--bad)}
 .fine{font-size:13px;color:var(--slate);line-height:1.6;text-align:center}
 .fine a{font-weight:600}
@@ -176,7 +226,7 @@ figure{margin:0}
 .gal-group+.gal-group{margin-top:30px}
 .gal-title{font-family:var(--font-display);font-weight:700;font-size:19px;margin:0 0 12px;display:flex;align-items:center;gap:10px}
 .gal-title::before{content:"";flex:none;width:14px;height:14px;background:var(--navy);clip-path:polygon(0 0,55% 0,100% 45%,100% 100%,0 100%)}
-.gal-title small{margin-inline-start:auto;font-family:var(--font-body);font-weight:400;font-size:13px;color:var(--slate);white-space:nowrap}
+.gal-title small{margin-inline-start:auto;font-family:var(--font-body);font-weight:400;font-size:13px;color:var(--slate);white-space:nowrap;padding-inline-start:8px}
 .strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding-inline:20px;scroll-padding-inline:20px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 .strip::-webkit-scrollbar{display:none}
 .strip .thumbs{display:contents}
@@ -203,7 +253,8 @@ figure{margin:0}
 .row .price small{font-family:var(--font-display);font-weight:500;font-size:14px;color:#B9CBE6;margin-inline-start:6px}
 .ledger .note{margin-top:22px;color:#D6E3F5;font-size:15.5px;max-width:40em}
 .ledger .btn-ghost{color:#fff;box-shadow:inset 0 0 0 2px #fff}
-.row .pick{display:inline-block;margin-top:4px;padding-block:8px;font-family:var(--font-display);font-weight:500;font-size:14px;color:#fff;text-underline-offset:5px}
+.row .pick{display:inline-block;margin-top:4px;padding-block:10px;font-family:var(--font-display);font-weight:500;font-size:14px;color:#fff;text-underline-offset:5px}
+.row .price b{direction:ltr;unicode-bidi:isolate;display:inline-block}
 
 /* decision */
 .decide{display:grid;gap:22px;margin-top:36px}
@@ -231,7 +282,8 @@ figure{margin:0}
 .faq details{border-bottom:1px solid var(--ice-2)}
 .faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px;padding-block:16px;font-family:var(--font-display);font-weight:700;font-size:17px;line-height:1.5}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";flex:none;font-weight:500;font-size:24px;line-height:1}
+.faq summary::after{content:"+";flex:none;font-weight:500;font-size:24px;line-height:1;width:24px;text-align:center}
+.faq summary:hover{color:var(--navy-2)}
 .faq details[open] summary::after{content:"\2212"}
 .faq p{color:var(--slate);font-size:15.5px;max-width:42em;padding-bottom:18px}
 
@@ -240,16 +292,18 @@ figure{margin:0}
 .final::before{content:"";position:absolute;z-index:-1;right:-70px;bottom:-70px;width:280px;height:280px;background:var(--navy-2);clip-path:polygon(0 0,52% 0,100% 48%,100% 100%,0 100%)}
 .final h2{font-weight:800;font-size:clamp(26px,7vw,40px)}
 .final p{color:#D6E3F5;margin-top:10px}
-.final .hero-cta{justify-content:center}
+.final .hero-cta{justify-content:center;margin-inline:auto}
 .final .tel{margin-top:18px;font-size:15px;color:#B9CBE6}
-.final .tel a{color:#fff;font-weight:600;text-decoration:none}
+.final .tel a{color:#fff;font-weight:600;text-decoration:none;padding-block:10px}
 
-footer{background:#00143A;color:#B9CBE6;padding-block:22px;font-size:13.5px;text-align:center;line-height:1.8}
+footer{background:#00143A;color:#B9CBE6;padding-block:22px 96px;font-size:13.5px;text-align:center;line-height:1.8}
 footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spacing:.04em}
 
 /* sticky bars */
 .dock{position:fixed;z-index:50;inset-inline:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px;background:rgba(255,255,255,.96);box-shadow:0 -8px 24px -14px rgba(0,30,80,.5)}
 .dock .btn{min-height:50px;padding:10px 12px;font-size:15px}
+.dock{transition:transform .25s ease}
+.dock-off .dock{transform:translateY(110%);pointer-events:none;visibility:hidden;transition:transform .25s ease,visibility 0s .25s}
 .fab{display:none}
 
 @media (min-width:700px){
@@ -258,10 +312,28 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
   .two{grid-template-columns:1fr 1fr}
 }
 @media (min-width:900px){
-  body{padding-bottom:0;font-size:18px}
-  .hero{background:linear-gradient(to left,rgba(0,30,80,.86),rgba(0,30,80,.66) 50%,rgba(0,30,80,.22)),url("assets/zed-hero.jpg") center 40%/cover no-repeat var(--navy)}
+  body{font-size:18px}
+  footer{padding-block:22px}
+  .hero{background:linear-gradient(to left,rgba(0,30,80,.88),rgba(0,30,80,.68) 50%,rgba(0,30,80,.22)),url("assets/zed-hero.jpg") center 40%/cover no-repeat var(--navy)}
+  .hero{background-image:linear-gradient(to left,rgba(0,30,80,.88),rgba(0,30,80,.68) 50%,rgba(0,30,80,.22)),image-set(url("assets/zed-hero.webp") type("image/webp"),url("assets/zed-hero.jpg") type("image/jpeg"))}
+  .jpg-only .hero{background-image:linear-gradient(to left,rgba(0,30,80,.88),rgba(0,30,80,.68) 50%,rgba(0,30,80,.22)),url("assets/zed-hero.jpg")}
   .hero .wrap{grid-template-columns:1.1fr .9fr;align-items:center;gap:48px;padding-block:52px 68px}
-  .hero-copy{margin:0;padding:0;background:none}
+  .hero-copy,.jpg-only .hero-copy{margin:0;padding:0;background:none}
+  .hero h1{font-size:clamp(36px,3.3vw,42px)}
+  .hero .lede{font-size:19px}
+  .hero-cta .btn{flex:0 0 auto;padding-inline:26px}
+  .top{position:sticky;top:0;z-index:40;box-shadow:0 1px 0 var(--ice-2)}
+  .top-cta{display:inline-flex;min-height:42px;padding:8px 18px;font-size:14.5px;border-radius:999px}
+  section{scroll-margin-top:70px}
+  .card{scroll-margin-top:86px}
+  .rows{grid-template-columns:repeat(3,1fr);gap:16px}
+  .row,.row:last-child{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:26px 26px 20px;border:1px solid rgba(255,255,255,.22);border-radius:var(--r);background:rgba(255,255,255,.05)}
+  .row>div:first-child{display:contents}
+  .row h3{order:1;font-size:24px}
+  .row .from{order:2}
+  .row .price{order:3;margin-block:6px 10px}
+  .row .price b{font-size:68px}
+  .row .pick{order:4;margin-top:auto}
   .top nav{display:flex;gap:26px;font-family:var(--font-display);font-weight:500;font-size:14.5px}
   .top nav a{text-decoration:none;padding-block:6px}
   .top nav a:hover{text-decoration:underline;text-underline-offset:6px}
@@ -283,7 +355,7 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
   .fab{display:inline-flex;position:fixed;z-index:50;left:14px;bottom:22px;width:60px;height:60px;min-height:0;padding:0;border-radius:999px;box-shadow:0 14px 30px -12px rgba(0,0,0,.5)}
   .fab svg{width:30px;height:30px}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.dock,.dock-off .dock{transition:none}}
 </style>
 </head>
 <body>
@@ -292,6 +364,8 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
   <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.300-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.100-.2.300-.7.800-.8 1-.2.200-.3.200-.5.100-.3-.1-1.100-.4-2-1.200-.7-.700-1.200-1.500-1.400-1.700-.1-.300 0-.400.100-.500l.4-.4c.1-.200.2-.300.3-.500.1-.200 0-.300 0-.500l-.8-1.800c-.2-.500-.4-.400-.6-.400h-.5c-.2 0-.4.100-.7.300-.2.300-.9.900-.9 2.200 0 1.300.9 2.500 1.100 2.700.1.200 1.800 2.800 4.400 3.900.6.300 1.100.400 1.500.500.6.200 1.200.200 1.600.100.500-.1 1.500-.6 1.700-1.200.2-.600.2-1.100.2-1.200-.100-.100-.300-.200-.500-.300z"/></symbol>
   <symbol id="i-n" viewBox="0 0 352 326"><path fill="currentColor" d="M0 113h113v213H0zM113 0h126l113 113H113zM239 113h113v213H239z"/></symbol>
 </svg>
+
+<a class="skip" href="#lead">روح لفورم التسجيل</a>
 
 <header class="top">
   <div class="wrap">
@@ -305,9 +379,12 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
       <a href="#gallery">الصور</a>
       <a href="#faq">الاسئلة</a>
     </nav>
-    <a class="top-wa js-wa" data-place="header" href="https://wa.me/201130482850" target="_blank" rel="noopener">
-      <svg aria-hidden="true"><use href="#i-wa"/></svg>واتساب
-    </a>
+    <div class="top-act">
+      <a class="top-wa js-wa" data-place="header" href="https://wa.me/201130482850" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-wa"/></svg>واتساب
+      </a>
+      <a class="btn btn-navy top-cta" href="#lead">سجل اهتمامك</a>
+    </div>
   </div>
 </header>
 
@@ -316,10 +393,10 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
 <!-- ================= HERO ================= -->
 <div class="hero">
   <div class="wrap">
-    <div class="hero-copy" role="img" aria-label="ساحة ZED West بالنوافير والابراج في الشيخ زايد">
-      <div class="eyebrow"><span class="ltr">ZED West</span><i></i><span>الشيخ زايد</span><i></i><span class="ltr">ORA Developments</span></div>
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="ltr">ORA Developments</span><i></i><span>م. نجيب ساويرس</span><i></i><span>الشيخ زايد</span></div>
       <h1><span class="ltr">ZED West</span> من ساويرس.. استلم شقتك متشطبة وقسط على 10 سنين</h1>
-      <p class="lede">في الشيخ زايد، من <span class="ltr">ORA Developments</span> (م. نجيب ساويرس). التشطيب كامل ومعاه التكييفات.</p>
+      <p class="lede">تشطيب كامل بالتكييفات، وادارة فندقية اختيارية من <span class="ltr">OBM</span>.</p>
       <div class="hero-facts">
         <div><small>استوديو تبدا من</small><b class="num">6.5</b><em>مليون جنيه</em></div>
         <div><small>غرفة تبدا من</small><b class="num">8</b><em>مليون جنيه</em></div>
@@ -341,14 +418,13 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
       <form id="lead-form" novalidate>
         <div class="field" id="f-name">
           <label for="lead-name">الاسم بالكامل</label>
-          <input type="text" id="lead-name" name="full_name" autocomplete="name" maxlength="80" placeholder="اكتب اسمك">
+          <input type="text" id="lead-name" name="full_name" autocomplete="name" maxlength="80" placeholder="اكتب اسمك" aria-required="true">
           <div class="err" id="e-name" role="alert"></div>
         </div>
 
         <div class="field" id="f-phone">
           <label for="lead-phone">رقم الموبايل</label>
           <div class="phone">
-            <input type="tel" id="lead-phone" name="phone" inputmode="tel" autocomplete="tel-national" maxlength="16" placeholder="01xxxxxxxxx">
             <select id="lead-code" name="country_code" aria-label="كود الدولة">
               <option value="20" selected>مصر +20</option>
               <option value="966">السعودية +966</option>
@@ -363,6 +439,7 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
               <option value="49">المانيا +49</option>
               <option value="other">كود تاني</option>
             </select>
+            <input type="tel" id="lead-phone" name="phone" inputmode="tel" autocomplete="tel-national" maxlength="16" placeholder="01xxxxxxxxx" aria-required="true">
           </div>
           <input type="tel" id="lead-code-other" name="country_code_other" inputmode="numeric" maxlength="5" placeholder="اكتب كود الدولة، مثال: 33" aria-label="كود الدولة" style="direction:ltr;text-align:left" hidden>
           <div class="err" id="e-phone" role="alert"></div>
@@ -381,7 +458,7 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
         <div class="two">
           <div class="field" id="f-budget">
             <label for="lead-budget">الميزانية</label>
-            <select id="lead-budget" name="budget">
+            <select id="lead-budget" name="budget" aria-required="true">
               <option value="" selected>اختار</option>
               <option>من 6.5 الى 8 مليون جنيه</option>
               <option>من 8 الى 11 مليون جنيه</option>
@@ -392,7 +469,7 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
           </div>
           <div class="field" id="f-time">
             <label for="lead-time">افضل وقت للاتصال</label>
-            <select id="lead-time" name="best_time">
+            <select id="lead-time" name="best_time" aria-required="true">
               <option value="" selected>اختار</option>
               <option>الصبح (9 - 12)</option>
               <option>بعد الضهر (12 - 5)</option>
@@ -433,7 +510,7 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
     <div class="sec-head">
       <div class="mark" aria-hidden="true"></div>
       <h2>الوحدات والاسعار</h2>
-      <p>الاسعار بالمليون جنيه، وكلها "تبدا من".</p>
+      <p>اسعار البداية لكل نوع وحدة. وكل الوحدات بتشطيب كامل بالتكييفات.</p>
     </div>
     <div class="rows">
       <div class="row"><div><h3>استوديو</h3><span class="from">تبدا من</span><a class="pick" href="#lead" data-unit="unit-studio">سجل اهتمامك بالاستوديو</a></div><div class="price"><b>6.5</b><small>مليون جنيه</small></div></div>
@@ -454,15 +531,15 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
     <div class="sec-head">
       <div class="mark" aria-hidden="true"></div>
       <h2>ليه <span class="ltr">ZED West</span>؟</h2>
-      <p>التفاصيل اللي بتفرق في القرار، قبل اسم المشروع.</p>
+      <p>3 حاجات بتفرق في قرارك.</p>
     </div>
     <div class="why">
-      <article><h3>مطور معروف</h3><p>المشروع من <span class="ltr">ORA Developments</span>، شركة المهندس نجيب ساويرس.</p></article>
-      <article><h3>في الشيخ زايد</h3><p>المشروع في مدينة الشيخ زايد.</p></article>
-      <article><h3>تشطيب كامل بالتكييفات</h3><p>الوحدة بتتسلم متشطبة بالكامل ومعاها التكييفات.</p></article>
+      <article><h3>مطور اسمه معروف</h3><p>المشروع من <span class="ltr">ORA Developments</span>، شركة المهندس نجيب ساويرس.</p></article>
+      <article><h3>في الشيخ زايد</h3><p>عنوانك في مدينة الشيخ زايد.</p></article>
+      <article><h3>تشطيب كامل بالتكييفات</h3><p>بتستلم وحدتك متشطبة بالكامل ومعاها التكييفات.</p></article>
     </div>
     <div class="decide">
-      <p class="quote">امتلاك العقار قرار.<span>إدارته قرار تاني.</span></p>
+      <p class="quote">امتلاك العقار قرار.<span>ادارته قرار تاني.</span></p>
       <div class="duo">
       <article>
         <div class="big num">10 <span style="font-size:18px;font-weight:500">سنين</span></div>
@@ -492,37 +569,37 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
     </div>
 
     <div class="gal-group">
-      <h3 class="gal-title">التشطيب والاطلالة<small aria-hidden="true">اسحب لباقي الصور</small></h3>
+      <h3 class="gal-title">التشطيب والاطلالة<small aria-hidden="true">اسحب للمزيد</small></h3>
       <div class="strip row4">
-        <figure class="ph lead l"><img src="assets/zed-fin-1.jpg" alt="ريسبشن وسفرة متشطبين بالكامل في ZED West وفتحات التكييف ظاهرة في السقف" width="1280" height="960" loading="lazy" decoding="async"></figure>
-        <figure class="ph p"><img src="assets/zed-fin-2.jpg" alt="غرفة نوم متشطبة بشبابيك كبيرة واطلالة على المدينة في ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
-        <figure class="ph p"><img src="assets/zed-fin-3.jpg" alt="حمام متشطب بالكامل في ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
-        <figure class="ph l"><img src="assets/zed-view-1.jpg" alt="بلكونة في ZED West وقت الغروب باطلالة على الحديقة" width="1280" height="960" loading="lazy" decoding="async"></figure>
+        <figure class="ph lead l"><picture><source srcset="assets/zed-fin-1.webp" type="image/webp"><img src="assets/zed-fin-1.jpg" alt="ريسبشن وسفرة متشطبين بالكامل في ZED West وفتحات التكييف ظاهرة في السقف" width="1280" height="960" loading="lazy" decoding="async"></picture></figure>
+        <figure class="ph p"><picture><source srcset="assets/zed-fin-2.webp" type="image/webp"><img src="assets/zed-fin-2.jpg" alt="غرفة نوم متشطبة بشبابيك كبيرة واطلالة على المدينة في ZED West" width="720" height="960" loading="lazy" decoding="async"></picture></figure>
+        <figure class="ph p"><picture><source srcset="assets/zed-fin-3.webp" type="image/webp"><img src="assets/zed-fin-3.jpg" alt="حمام متشطب بالكامل في ZED West" width="720" height="960" loading="lazy" decoding="async"></picture></figure>
+        <figure class="ph l"><picture><source srcset="assets/zed-view-1.webp" type="image/webp"><img src="assets/zed-view-1.jpg" alt="بلكونة في ZED West وقت الغروب باطلالة على الحديقة" width="1280" height="960" loading="lazy" decoding="async"></picture></figure>
       </div>
     </div>
 
     <div class="gal-group">
-      <h3 class="gal-title">المباني والمساحات الخضرا<small aria-hidden="true">اسحب لباقي الصور</small></h3>
+      <h3 class="gal-title">المباني والمساحات الخضرا<small aria-hidden="true">اسحب للمزيد</small></h3>
       <div class="strip mosaic">
-        <figure class="ph lead l"><img src="assets/zed-ext-1.jpg" alt="مباني ZED West السكنية البيضا حوالين ساحة واسعة تحت سما زرقا" width="1280" height="963" loading="lazy" decoding="async"></figure>
+        <figure class="ph lead l"><picture><source srcset="assets/zed-ext-1.webp" type="image/webp"><img src="assets/zed-ext-1.jpg" alt="مباني ZED West السكنية البيضا حوالين ساحة واسعة تحت سما زرقا" width="1280" height="963" loading="lazy" decoding="async"></picture></figure>
         <div class="thumbs">
-          <figure class="ph p"><img src="assets/zed-ext-2.jpg" alt="برج القوس المميز في ZED West والنخل قدامه" width="720" height="960" loading="lazy" decoding="async"></figure>
-          <figure class="ph p"><img src="assets/zed-ext-3.jpg" alt="مساحة خضرا واسعة قدام مباني ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
-          <figure class="ph l"><img src="assets/zed-ext-4.jpg" alt="ابراج ZED West وحديقة فيها تراك للجري" width="960" height="720" loading="lazy" decoding="async"></figure>
-          <figure class="ph p"><img src="assets/zed-ext-5.jpg" alt="برج القوس في ZED West من الساحة" width="720" height="960" loading="lazy" decoding="async"></figure>
+          <figure class="ph p"><picture><source srcset="assets/zed-ext-2.webp" type="image/webp"><img src="assets/zed-ext-2.jpg" alt="برج القوس المميز في ZED West والنخل قدامه" width="720" height="960" loading="lazy" decoding="async"></picture></figure>
+          <figure class="ph p"><picture><source srcset="assets/zed-ext-3.webp" type="image/webp"><img src="assets/zed-ext-3.jpg" alt="مساحة خضرا واسعة قدام مباني ZED West" width="720" height="960" loading="lazy" decoding="async"></picture></figure>
+          <figure class="ph l"><picture><source srcset="assets/zed-ext-4.webp" type="image/webp"><img src="assets/zed-ext-4.jpg" alt="ابراج ZED West وحديقة فيها تراك للجري" width="960" height="720" loading="lazy" decoding="async"></picture></figure>
+          <figure class="ph p"><picture><source srcset="assets/zed-ext-5.webp" type="image/webp"><img src="assets/zed-ext-5.jpg" alt="برج القوس في ZED West من الساحة" width="720" height="960" loading="lazy" decoding="async"></picture></figure>
         </div>
       </div>
     </div>
 
     <div class="gal-group">
-      <h3 class="gal-title">من جوه<small aria-hidden="true">اسحب لباقي الصور</small></h3>
+      <h3 class="gal-title">من جوه<small aria-hidden="true">اسحب للمزيد</small></h3>
       <div class="strip mosaic">
-        <figure class="ph lead l"><img src="assets/zed-int-1.jpg" alt="ريسبشن مفتوح على بلكونة باطلالة على المدينة في ZED West" width="1280" height="960" loading="lazy" decoding="async"></figure>
+        <figure class="ph lead l"><picture><source srcset="assets/zed-int-1.webp" type="image/webp"><img src="assets/zed-int-1.jpg" alt="ريسبشن مفتوح على بلكونة باطلالة على المدينة في ZED West" width="1280" height="960" loading="lazy" decoding="async"></picture></figure>
         <div class="thumbs">
-          <figure class="ph p"><img src="assets/zed-int-2.jpg" alt="ريسبشن بسقف عالي وشبابيك من الارض للسقف في ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
-          <figure class="ph p"><img src="assets/zed-int-3.jpg" alt="سفرة بسقف عالي وشبابيك كبيرة واطلالة على المدينة في ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
-          <figure class="ph p"><img src="assets/zed-int-4.jpg" alt="لوبي بحوايط رخام وقعدة انتظار في ZED West" width="720" height="960" loading="lazy" decoding="async"></figure>
-          <figure class="ph l"><img src="assets/zed-int-5.jpg" alt="غرفة نوم بالوان هادية واطلالة على المدينة في ZED West" width="960" height="720" loading="lazy" decoding="async"></figure>
+          <figure class="ph p"><picture><source srcset="assets/zed-int-2.webp" type="image/webp"><img src="assets/zed-int-2.jpg" alt="ريسبشن بسقف عالي وشبابيك من الارض للسقف في ZED West" width="720" height="960" loading="lazy" decoding="async"></picture></figure>
+          <figure class="ph p"><picture><source srcset="assets/zed-int-3.webp" type="image/webp"><img src="assets/zed-int-3.jpg" alt="سفرة بسقف عالي وشبابيك كبيرة واطلالة على المدينة في ZED West" width="720" height="960" loading="lazy" decoding="async"></picture></figure>
+          <figure class="ph p"><picture><source srcset="assets/zed-int-4.webp" type="image/webp"><img src="assets/zed-int-4.jpg" alt="لوبي بحوايط رخام وقعدة انتظار في ZED West" width="720" height="960" loading="lazy" decoding="async"></picture></figure>
+          <figure class="ph l"><picture><source srcset="assets/zed-int-5.webp" type="image/webp"><img src="assets/zed-int-5.jpg" alt="غرفة نوم بالوان هادية واطلالة على المدينة في ZED West" width="960" height="720" loading="lazy" decoding="async"></picture></figure>
         </div>
       </div>
     </div>
@@ -537,7 +614,7 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
 <!-- ================= 4. WHY NOBLE ================= -->
 <section class="noble" id="noble">
   <div class="wrap noble-grid">
-    <img src="assets/brand-banner.jpg" alt="Noble Investment - Because Your Investment Should Be Noble" width="960" height="356">
+    <picture><source srcset="assets/brand-banner.webp" type="image/webp"><img src="assets/brand-banner.jpg" alt="Noble Investment - Because Your Investment Should Be Noble" width="960" height="356" loading="lazy" decoding="async"></picture>
     <div>
       <div class="sec-head" style="margin-bottom:0">
         <div class="mark" aria-hidden="true"></div>
@@ -562,14 +639,14 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
       <h2>اسئلة بتتسال كتير</h2>
     </div>
     <div class="faq">
-      <details open><summary>مين المطور بتاع <span class="ltr">ZED West</span>؟</summary><p><span class="ltr">ORA Developments</span>، شركة المهندس نجيب ساويرس.</p></details>
-      <details><summary>المشروع فين؟</summary><p>في مدينة الشيخ زايد.</p></details>
-      <details><summary>الاسعار بتبدا من كام؟</summary><p>الاستوديو يبدا من 6.5 مليون جنيه، الغرفة من 8 مليون، والغرفتين من 11 مليون.</p></details>
-      <details><summary>الوحدات بتتسلم متشطبة؟</summary><p>ايوه، تشطيب كامل بالتكييفات.</p></details>
-      <details><summary>ايه نظام السداد؟</summary><p>فيه انظمة تقسيط حتى 10 سنين. المقدم وتفاصيل الاقساط المستشار هيوضحها لك.</p></details>
-      <details><summary>يعني ايه ادارة فندقية؟ وهل هي اجبارية؟</summary><p>هي خدمة اختيارية من <span class="ltr">OBM</span> لادارة الوحدة. تختارها لو حابب، ومش اجبارية.</p></details>
-      <details><summary>انا برا مصر، ينفع اتابع معاكم؟</summary><p>ايوه، نقدر نتابع معاك اونلاين. اختار كود بلدك في الفورم او كلمنا واتساب.</p></details>
-      <details><summary>المساحات ومواعيد الاستلام ايه؟</summary><p>بتختلف حسب الوحدة. سجل بياناتك والمستشار هيبعت لك التفاصيل.</p></details>
+      <details open><summary><span>مين المطور بتاع <span class="ltr">ZED West</span>؟</span></summary><p><span class="ltr">ORA Developments</span>، شركة المهندس نجيب ساويرس.</p></details>
+      <details><summary><span>المشروع فين؟</span></summary><p>في مدينة الشيخ زايد.</p></details>
+      <details><summary><span>الاسعار بتبدا من كام؟</span></summary><p>الاستوديو يبدا من 6.5 مليون جنيه، الغرفة من 8 مليون، والغرفتين من 11 مليون.</p></details>
+      <details><summary><span>الوحدات بتتسلم متشطبة؟</span></summary><p>ايوه، تشطيب كامل بالتكييفات.</p></details>
+      <details><summary><span>ايه نظام السداد؟</span></summary><p>فيه انظمة تقسيط حتى 10 سنين. المقدم وتفاصيل الاقساط المستشار هيوضحها لك.</p></details>
+      <details><summary><span>يعني ايه ادارة فندقية؟ وهل هي اجبارية؟</span></summary><p>هي خدمة اختيارية من <span class="ltr">OBM</span> لادارة الوحدة. تختارها لو حابب، ومش اجبارية.</p></details>
+      <details><summary><span>انا برا مصر، ينفع اتابع معاكم؟</span></summary><p>ايوه، نقدر نتابع معاك اونلاين. اختار كود بلدك في الفورم او كلمنا واتساب.</p></details>
+      <details><summary><span>المساحات ومواعيد الاستلام ايه؟</span></summary><p>بتختلف حسب الوحدة. سجل بياناتك والمستشار هيبعت لك التفاصيل.</p></details>
     </div>
   </div>
 </section>
@@ -603,6 +680,20 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
   <a class="btn btn-wa js-wa" data-place="dock" href="https://wa.me/201130482850" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>واتساب</a>
 </div>
 <a class="btn btn-wa fab js-wa" data-place="fab" href="https://wa.me/201130482850" target="_blank" rel="noopener" aria-label="كلمنا واتساب" title="كلمنا واتساب"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+
+<!-- Mobile dock steps aside while the lead form is on screen, so it never
+     covers the fields or the submit button. -->
+<script>
+(function(){
+  try {
+    var card = document.getElementById("lead");
+    if (!card || !("IntersectionObserver" in window)) return;
+    new IntersectionObserver(function(entries){
+      document.body.classList.toggle("dock-off", entries[0].isIntersecting);
+    }, { rootMargin: "-30% 0px -30% 0px" }).observe(card);
+  } catch(e){}
+})();
+</script>
 
 <!-- Price rows: tapping "سجل اهتمامك بـ..." pre-selects that unit type in the form. -->
 <script>
