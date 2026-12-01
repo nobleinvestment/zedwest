@@ -356,6 +356,7 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
   .fab svg{width:30px;height:30px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.dock,.dock-off .dock{transition:none}}
+  .opt{font-weight:400;opacity:.65;font-size:.85em}
 </style>
 </head>
 <body>
@@ -446,13 +447,13 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
         </div>
 
         <div class="field" id="f-job">
-          <label for="lead-job">الوظيفة</label>
-          <input type="text" id="lead-job" name="job_title" autocomplete="organization-title" maxlength="60" placeholder="مثال: مهندس، دكتور، صاحب شركة" aria-required="true">
+          <label for="lead-job">الوظيفة <small class="opt">(اختياري)</small></label>
+          <input type="text" id="lead-job" name="job_title" autocomplete="organization-title" maxlength="60" placeholder="مثال: مهندس، دكتور، صاحب شركة">
           <div class="err" id="e-job" role="alert"></div>
         </div>
 
         <div class="field" id="f-unit">
-          <span class="lbl" id="unit-lbl">نوع الوحدة</span>
+          <span class="lbl" id="unit-lbl">نوع الوحدة <small class="opt">(اختياري)</small></span>
           <div class="chips" role="radiogroup" aria-labelledby="unit-lbl">
             <label><input type="radio" name="unit_type" id="unit-studio" value="استوديو"><span>استوديو</span></label>
             <label><input type="radio" name="unit_type" id="unit-1br" value="غرفة"><span>غرفة</span></label>
@@ -463,8 +464,8 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
 
         <div class="two">
           <div class="field" id="f-budget">
-            <label for="lead-budget">الميزانية</label>
-            <select id="lead-budget" name="budget" aria-required="true">
+            <label for="lead-budget">الميزانية <small class="opt">(اختياري)</small></label>
+            <select id="lead-budget" name="budget">
               <option value="" selected>اختار</option>
               <option>من 6.5 الى 8 مليون جنيه</option>
               <option>من 8 الى 11 مليون جنيه</option>
@@ -474,8 +475,8 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
             <div class="err" id="e-budget" role="alert"></div>
           </div>
           <div class="field" id="f-time">
-            <label for="lead-time">افضل وقت للاتصال</label>
-            <select id="lead-time" name="best_time" aria-required="true">
+            <label for="lead-time">افضل وقت للاتصال <small class="opt">(اختياري)</small></label>
+            <select id="lead-time" name="best_time">
               <option value="" selected>اختار</option>
               <option>الصبح (9 - 12)</option>
               <option>بعد الضهر (12 - 5)</option>
@@ -720,9 +721,11 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
       var place = this.getAttribute("data-place") || "";
       track("Contact", { content_name: "ZED West", method: "whatsapp", placement: place });
       track("WhatsAppClick", { placement: place }, true);
-      if (this.getAttribute("data-lead") === "1" && !this._leadFired){
-        this._leadFired = true;
-        track("Lead", { content_name: "ZED West", lead_channel: "whatsapp" });
+      // Every WhatsApp click counts as a Lead for Meta, once per page visit,
+      // so the campaign can learn from the people who choose WhatsApp.
+      if (!window.__waLeadFired){
+        window.__waLeadFired = true;
+        track("Lead", { content_name: "ZED West", lead_channel: "whatsapp", placement: place });
       }
     });
   }
@@ -768,21 +771,15 @@ footer b{color:#fff;font-family:var(--font-display);font-weight:500;letter-spaci
     }
     if (phoneMsg) fail("phone", phoneMsg, $("lead-phone")); else setErr("phone", "");
 
-    var job = $("lead-job").value.replace(/\s+/g, " ").trim();
-    if (job.length < 2) fail("job", "اكتب وظيفتك.", $("lead-job")); else setErr("job", "");
-
+    // Only name and phone are required; the rest are optional extras.
+    var job = $("lead-job").value.replace(/\s+/g, " ").trim() || "-";
     var unitEl = form.querySelector('input[name="unit_type"]:checked');
-    if (!unitEl) fail("unit", "اختار نوع الوحدة.", $("unit-studio")); else setErr("unit", "");
-
-    var budget = $("lead-budget").value;
-    if (!budget) fail("budget", "اختار الميزانية.", $("lead-budget")); else setErr("budget", "");
-
-    var time = $("lead-time").value;
-    if (!time) fail("time", "اختار افضل وقت للاتصال.", $("lead-time")); else setErr("time", "");
+    var budget = $("lead-budget").value || "-";
+    var time = $("lead-time").value || "-";
 
     if (errs){ if (first) first.focus(); return null; }
     return { name: name, code: code, phone: phone, mobile: "+" + code + phone,
-             job: job, unit: unitEl.value, budget: budget, time: time };
+             job: job, unit: unitEl ? unitEl.value : "-", budget: budget, time: time };
   }
 
   function utmNote(){
